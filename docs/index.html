@@ -94,7 +94,7 @@
   <section id="confidentialite">
     <h2>Politique de confidentialité</h2>
     <p>BadUp aide un joueur de badminton à préparer sa séance d’entraînement (exercices, séances, séance express), puis à la suivre au bord du terrain : minuteur, effort et récup, annonces vocales. Cette page explique quelles données l’application utilise, où elles sont gardées, et comment les effacer.</p>
-    <div class="callout">En bref : l’application marche sans compte, et tout reste sur ton téléphone. Le compte, facultatif, sert seulement à ajouter des partenaires : le serveur ne garde que ton adresse email, ton prénom, ton niveau et tes partenaires. Pas de publicité, pas de statistiques d’usage, pas de revente de données, pas de géolocalisation.</div>
+    <div class="callout">En bref : l’application marche sans compte, et tout reste sur ton téléphone. Le compte, facultatif, sert seulement à ajouter des partenaires : le serveur ne garde que ton adresse email, ton prénom, ton niveau, tes partenaires et ce que vous vous envoyez. Pas de publicité, pas de statistiques d’usage, pas de revente de données, pas de géolocalisation.</div>
 
     <h3>Ce qui reste sur ton téléphone</h3>
     <p>Sans compte comme avec, ces données sont enregistrées <strong>uniquement sur ton téléphone</strong> et ne sont envoyées nulle part :</p>
@@ -115,6 +115,7 @@
       <li><strong>Tes partenaires</strong> : la liste des comptes avec qui tu es partenaire, et depuis quand.</li>
       <li><strong>Les séances que tu partages</strong> avec un partenaire : titre, nombre de joueurs et exercices. Effacées dès qu’il les ajoute ou les ignore, sinon au bout de 30 jours.</li>
       <li><strong>Tes invitations</strong> à une séance planifiée : titre, date, heure, durée, nombre de joueurs, les partenaires invités et leurs réponses. Effacées le lendemain de la séance.</li>
+      <li><strong>L’adresse de notification de ton téléphone</strong> (fournie par Firebase Cloud Messaging) et tes choix « Séance reçue » et « Invitations », pour te prévenir quand un partenaire t’envoie une séance ou t’invite. Effacée quand tu te déconnectes. Le texte de ces notifications (prénom du partenaire, titre et date de la séance) est gardé au plus un jour.</li>
     </ul>
 
     <h3>Pourquoi</h3>
@@ -132,7 +133,7 @@
     <h3>Autorisations du téléphone</h3>
     <ul>
       <li><strong>Appareil photo</strong> : seulement pour scanner le code QR d’un partenaire, quand tu le demandes. L’image n’est ni enregistrée ni envoyée.</li>
-      <li><strong>Notifications</strong> : pour les rappels de séance que tu as choisis.</li>
+      <li><strong>Notifications</strong> : pour les rappels de séance que tu as choisis et, avec un compte, pour les séances et invitations de tes partenaires (désactivables dans l’écran Notifications).</li>
       <li><strong>Démarrage du téléphone</strong> : pour reprogrammer tes rappels après un redémarrage.</li>
     </ul>
 
@@ -140,6 +141,7 @@
     <ul>
       <li><strong>Supabase</strong> (serveurs en Europe) : hébergement des comptes et de la liste des partenaires.</li>
       <li><strong>Gmail</strong> (Google) : envoi des emails contenant un code (confirmation de l’adresse, mot de passe oublié).</li>
+      <li><strong>Firebase Cloud Messaging</strong> (Google) : acheminement des notifications de tes partenaires jusqu’à ton téléphone, avec un compte seulement.</li>
     </ul>
     <p>Aucune de ces données n’est vendue ni utilisée à des fins publicitaires.</p>
 
@@ -165,6 +167,7 @@
       <li>Ton compte : adresse email, prénom, niveau et code partenaire.</li>
       <li>Tous tes liens de partenaires : tu disparais de la liste de tes partenaires.</li>
       <li>Les séances partagées et les invitations que tu as envoyées ou reçues.</li>
+      <li>L’adresse de notification de ton téléphone et les notifications en attente.</li>
     </ul>
     <p>Rien n’est conservé sur le serveur. Tes séances et ton historique, gardés sur ton téléphone, y restent : pour les effacer aussi, voir ci-dessous.</p>
   </section>
