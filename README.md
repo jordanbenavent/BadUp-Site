@@ -2,6 +2,9 @@
 
 Public pages of the BadUp app, served by GitHub Pages from `main` / `docs` (plain HTML, `.nojekyll`).
 
+- On iPhone (the web version of the app): https://jordanbenavent.github.io/BadUp-Site/#iphone, the app itself at
+  https://jordanbenavent.github.io/BadUp-Site/app/ (`docs/app`, built by `app/tool/publish_web.sh` in the app
+  repository: do not edit by hand)
 - Privacy policy: https://jordanbenavent.github.io/BadUp-Site/
 - Account deletion: https://jordanbenavent.github.io/BadUp-Site/#suppression
 - Data deletion (without deleting the account): https://jordanbenavent.github.io/BadUp-Site/#donnees

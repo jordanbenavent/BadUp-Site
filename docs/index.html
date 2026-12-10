@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>BadUp · Confidentialité</title>
-  <meta name="description" content="BadUp, l’app d’entraînement badminton : politique de confidentialité, et comment supprimer son compte ou ses données.">
+  <title>BadUp · Sur iPhone, confidentialité</title>
+  <meta name="description" content="BadUp, l’app d’entraînement badminton : l’utiliser sur iPhone, politique de confidentialité, et comment supprimer son compte ou ses données.">
   <style>
     /* The app's colors (palette v2, design/tokens.json): navy, citron, turquoise */
     :root {
@@ -67,6 +67,10 @@
       background: color-mix(in srgb, var(--highlight) 14%, transparent); border-radius: 0 8px 8px 0;
     }
     .muted { color: var(--muted); font-size: 14px; }
+    .button {
+      display: inline-block; margin: 12px 0 4px; padding: 14px 28px; border-radius: 999px;
+      background: var(--accent); color: #0B1626; font-weight: 700; text-decoration: none;
+    }
   </style>
 </head>
 <body>
@@ -80,8 +84,9 @@
         <p class="tagline">Fais monter ton bad</p>
       </div>
     </div>
-    <p class="updated">L’app qui prépare et rythme tes séances d’entraînement de badminton · mis à jour le 9 décembre 2026</p>
+    <p class="updated">L’app qui prépare et rythme tes séances d’entraînement de badminton · mis à jour le 10 décembre 2026</p>
     <nav>
+      <a href="#iphone">Sur iPhone</a>
       <a href="#confidentialite">Confidentialité</a>
       <a href="#suppression">Supprimer mon compte</a>
       <a href="#donnees">Supprimer mes données</a>
@@ -90,6 +95,25 @@
   </div>
 </header>
 <main>
+
+  <section id="iphone">
+    <h2>BadUp sur iPhone</h2>
+    <p>BadUp n’est pas encore sur l’App Store. En attendant, tu l’utilises depuis Safari, comme une app : mêmes écrans, mêmes exercices, mêmes séances.</p>
+    <a class="button" href="app/">Ouvrir BadUp</a>
+    <h3>L’installer sur l’écran d’accueil</h3>
+    <ol>
+      <li>Ouvre cette page dans <strong>Safari</strong>, puis touche « Ouvrir BadUp ».</li>
+      <li>Touche <strong>Partager</strong> (le carré avec une flèche), puis <strong>« Sur l’écran d’accueil »</strong>.</li>
+      <li>Ouvre BadUp depuis sa nouvelle icône : elle s’affiche en plein écran, comme une app.</li>
+    </ol>
+    <div class="callout">Ouvre-la toujours depuis l’icône. Tes séances, ton historique et tes exercices sont gardés par Safari, sur ton iPhone : ajoutée à l’écran d’accueil, Safari ne les efface pas.</div>
+    <h3>Ce qui change par rapport à Android</h3>
+    <ul>
+      <li>Pas de rappels de séance ni de notifications des partenaires (séance reçue, invitation, réponse) : tu les vois en ouvrant l’app.</li>
+      <li>Il faut une connexion pour ouvrir l’app.</li>
+      <li>L’éditeur de schéma se tourne en paysage : désactive le verrouillage de la rotation pour l’utiliser.</li>
+    </ul>
+  </section>
 
   <section id="confidentialite">
     <h2>Politique de confidentialité</h2>
@@ -105,6 +129,7 @@
       <li>ton profil : prénom, niveau, ce que tu joues (simple, double, mixte) ;</li>
       <li>tes réglages : rappels de séance, son, voix, écran allumé.</li>
     </ul>
+    <p>Sur iPhone, la version web de BadUp garde ces mêmes données dans Safari, sur ton iPhone (le stockage du site), et ne les envoie nulle part non plus.</p>
     <p>Les rappels de séance sont des notifications programmées par le téléphone lui-même : aucun serveur ne les envoie. Les annonces vocales utilisent la synthèse vocale de ton téléphone.</p>
 
     <h3>Ce que garde le serveur, si tu crées un compte</h3>
@@ -141,7 +166,8 @@
     <ul>
       <li><strong>Supabase</strong> (serveurs en Europe) : hébergement des comptes et de la liste des partenaires.</li>
       <li><strong>Gmail</strong> (Google) : envoi des emails contenant un code (confirmation de l’adresse, mot de passe oublié).</li>
-      <li><strong>Firebase Cloud Messaging</strong> (Google) : acheminement des notifications de tes partenaires jusqu’à ton téléphone, avec un compte seulement.</li>
+      <li><strong>Firebase Cloud Messaging</strong> (Google) : acheminement des notifications de tes partenaires jusqu’à ton téléphone Android, avec un compte seulement.</li>
+      <li><strong>GitHub Pages</strong> (GitHub) : hébergement de cette page et de la version web de BadUp. Comme tout hébergeur, GitHub reçoit l’adresse IP des visiteurs ; BadUp ne t’y suit pas (pas de cookies, pas de statistiques).</li>
     </ul>
     <p>Aucune de ces données n’est vendue ni utilisée à des fins publicitaires.</p>
 

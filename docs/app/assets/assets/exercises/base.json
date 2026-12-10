@@ -1,0 +1,1607 @@
+{
+  "version": 1,
+  "exercises": [
+    {
+      "id": "net-rush-and-recovery",
+      "name": "Rush au filet + replacement",
+      "goal": "Frapper vers le bas (rusher) les volants qui arrivent haut au filet, puis revenir au centre. Le relanceur alimente depuis l’autre côté du filet.",
+      "theme": "net",
+      "players": { "min": 2, "max": 4 },
+      "groupSetup": "À 3 : deux joueurs pour un relanceur, ils alternent à chaque série. À 4 : deux ateliers, un par moitié de terrain dans la longueur.",
+      "equipment": "1 boîte de volants",
+      "roles": [
+        { "id": "player", "name": "Joueur", "initial": "J" },
+        { "id": "feeder", "name": "Relanceur", "initial": "R" }
+      ],
+      "diagram": {
+        "players": [
+          { "role": "player", "at": [3.9, 3.05] },
+          { "role": "feeder", "at": [8.0, 3.05] }
+        ],
+        "rally": [
+          { "hitter": 1, "from": [8.0, 3.05], "to": [6.0, 1.2], "label": "Volant haut au filet" },
+          { "hitter": 0, "from": [6.0, 1.2], "to": [8.6, 1.7], "type": "rush", "label": "Rush" },
+          { "hitter": 1, "from": [8.0, 3.05], "to": [6.0, 4.9], "label": "Volant haut au filet" },
+          { "hitter": 0, "from": [6.0, 4.9], "to": [8.6, 4.4], "type": "rush", "label": "Rush" }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 30, "rest": 30, "sets": 6 },
+          "steps": [
+            "Le joueur se place au centre de son demi-terrain ; le relanceur en face, tout près du filet, avec les volants.",
+            "Le relanceur lance à la main un volant juste au-dessus du filet, une fois à gauche, une fois à droite.",
+            "Le joueur avance, frappe le volant vers le bas sans toucher le filet, puis revient au centre à reculons, face au filet.",
+            "Un volant toutes les 3 secondes environ. On inverse les rôles à chaque série."
+          ],
+          "keyPoints": "Raquette haute dès le départ, frapper devant le corps avec un petit geste sec. Le replacement fait partie de l’exercice."
+        },
+        "intermediate": {
+          "timer": { "effort": 30, "rest": 30, "sets": 8 },
+          "steps": [
+            "Le joueur au centre de son demi-terrain ; le relanceur en face, près du filet, avec sa raquette et les volants.",
+            "Le relanceur envoie à la raquette un volant juste au-dessus du filet, à gauche ou à droite, sans prévenir.",
+            "Le joueur rushe, puis revient au centre : le volant suivant part dès qu’il y est.",
+            "Rythme soutenu : un volant toutes les 2 secondes. On inverse les rôles à chaque série."
+          ],
+          "keyPoints": "Rester sur l’avant des pieds, raquette au-dessus de la bande. Frapper vers le bas et vers le corps, pas vers le fond."
+        },
+        "advanced": {
+          "timer": { "effort": 20, "rest": 20, "sets": 12 },
+          "steps": [
+            "Le joueur au centre de son demi-terrain ; le relanceur en face, près du filet, avec une boîte de volants.",
+            "Le relanceur envoie les volants très vite, l’un après l’autre (multivolants), à gauche et à droite.",
+            "Volant au-dessus du filet : le joueur le rushe. Volant plus bas : il le renvoie juste derrière le filet (contre-amorti).",
+            "Retour au centre entre chaque volant. 20 s à fond, 20 s de récup ; on inverse les rôles à chaque série."
+          ],
+          "keyPoints": "Lire tôt, décider tôt. Raquette haute, geste court et arrêté sur le rush, replacement en repoussant sur la jambe avant."
+        }
+      }
+    },
+    {
+      "id": "net-duel",
+      "name": "Duel au filet",
+      "goal": "Jeu au filet à deux : chacun renvoie le volant juste derrière le filet, le plus près possible. Travaille le toucher et la prise du volant le plus haut possible.",
+      "theme": "net",
+      "players": { "min": 2, "max": 4 },
+      "groupSetup": "À 4 : deux duels côte à côte, un par moitié de terrain dans la longueur. À 3 : on tourne à chaque série, le troisième compte les fautes.",
+      "equipment": "Quelques volants",
+      "diagram": {
+        "players": [
+          { "at": [5.0, 3.05] },
+          { "at": [8.4, 3.05] }
+        ],
+        "rally": [
+          { "hitter": 0, "from": [5.0, 3.05], "to": [7.9, 2.5], "type": "net", "label": "Amorti au filet" },
+          { "hitter": 1, "from": [7.9, 2.5], "to": [5.5, 3.6], "type": "net", "label": "Amorti au filet" },
+          { "hitter": 0, "from": [5.5, 3.6], "to": [7.9, 4.0], "type": "net", "label": "Amorti au filet" }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 40, "rest": 20, "sets": 6 },
+          "steps": [
+            "Un joueur de chaque côté du filet, entre le filet et la ligne de service court (la ligne la plus proche du filet).",
+            "On s’échange des amortis : petites frappes douces qui passent au ras du filet et retombent juste derrière.",
+            "Échange coopératif : objectif 10 échanges sans faute, puis on recommence."
+          ],
+          "keyPoints": "Raquette devant, tamis ouvert : accompagner le volant sans frapper. Fente avant sur la jambe du côté de la raquette."
+        },
+        "intermediate": {
+          "timer": { "effort": 40, "rest": 20, "sets": 8 },
+          "steps": [
+            "Un joueur de chaque côté du filet, entre le filet et la ligne de service court.",
+            "Échange d’amortis en variant droit (en face) et croisé (en diagonale).",
+            "Un volant qui passe trop haut se fait rusher : l’autre le frappe vers le bas. 40 s de jeu, 20 s de récup."
+          ],
+          "keyPoints": "Revenir en position d’attente après chaque frappe. Plus le volant est pris haut, plus l’amorti est serré."
+        },
+        "advanced": {
+          "timer": { "effort": 45, "rest": 15, "sets": 8 },
+          "steps": [
+            "Un joueur de chaque côté du filet, entre le filet et la ligne de service court.",
+            "On joue les points : on gagne l’échange si l’autre fait la faute ou laisse un volant trop haut.",
+            "Varier amorti tranché (le volant tourne sur lui-même), contre-amorti croisé et feinte de lift (faire mine de l’envoyer au fond).",
+            "Tout volant au-dessus du filet se frappe fort vers le bas (kill). 45 s de jeu, 15 s de récup."
+          ],
+          "keyPoints": "Prendre le volant tôt, au-dessus de la bande. Même préparation pour l’amorti, le tranché et la feinte."
+        }
+      }
+    },
+    {
+      "id": "net-shadow",
+      "name": "Shadow avant et frappes à vide",
+      "goal": "Shadow (déplacement sans volant) vers les deux coins du filet : on mime la frappe, puis on revient au centre. Travaille la fente et le retour.",
+      "theme": "net",
+      "players": { "min": 1, "max": 4 },
+      "groupSetup": "À plusieurs : un joueur par moitié de terrain dans la longueur, ou on tourne à chaque série.",
+      "equipment": "Une raquette",
+      "diagram": {
+        "players": [
+          { "at": [4.2, 3.05] }
+        ],
+        "moves": [
+          { "from": [4.6, 2.7], "to": [6.0, 0.9], "label": "Fente vers le coin du filet, puis retour au centre" },
+          { "from": [4.6, 3.4], "to": [6.0, 5.2], "label": "Fente vers le coin du filet, puis retour au centre" }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 30, "rest": 30, "sets": 6 },
+          "steps": [
+            "Partir du centre de son demi-terrain, en position d’attente : pieds écartés, genoux fléchis, raquette devant.",
+            "Avancer vers un coin du filet, finir par une fente (grand pas avant) et mimer une petite frappe juste derrière le filet.",
+            "Revenir au centre en poussant sur la jambe avant. Alterner coin droit et coin gauche, à vitesse moyenne."
+          ],
+          "keyPoints": "Dernier pas sur la jambe côté raquette, genou au-dessus du pied. Revenir au centre en poussant sur la jambe avant."
+        },
+        "intermediate": {
+          "timer": { "effort": 30, "rest": 20, "sets": 10 },
+          "steps": [
+            "Partir du centre, en position d’attente, avec un petit saut d’élan (rebond sur place) avant chaque départ.",
+            "Choisir un coin du filet au hasard et imaginer le volant : haut, on mime un rush ; bas, un amorti ou un lift.",
+            "Revenir au centre après chaque coin. 30 s à vitesse de match, 20 s de récup."
+          ],
+          "keyPoints": "Raquette haute en arrivant au filet pour prendre le volant le plus tôt possible. Buste droit dans la fente."
+        },
+        "advanced": {
+          "timer": { "effort": 20, "rest": 20, "sets": 12 },
+          "steps": [
+            "Partir du centre, en position d’attente, avec un petit saut d’élan avant chaque départ.",
+            "Ajouter des feintes : partir vers un coin, freiner à mi-chemin, repartir vers l’autre coin.",
+            "Finir chaque fente par un geste précis (amorti, rush ou lift), puis revenir. 20 s à vitesse maximale, 20 s de récup."
+          ],
+          "keyPoints": "La vitesse vient du départ et du retour, pas de la fente. Si la fente s’allonge ou si le buste tombe, ralentir."
+        }
+      }
+    },
+    {
+      "id": "net-self-feed",
+      "name": "Filet en autolancer",
+      "goal": "Seul au filet, on se lance soi-même le volant et on le renvoie de l’autre côté. Travaille le toucher et le choix du coup selon la hauteur du volant.",
+      "theme": "net",
+      "players": { "min": 1, "max": 4 },
+      "groupSetup": "À plusieurs : chacun son coin de filet, deux joueurs par côté, et on ramasse les volants ensemble entre les séries.",
+      "equipment": "1 boîte de volants",
+      "diagram": {
+        "players": [
+          { "at": [5.6, 3.05] }
+        ],
+        "shots": [
+          { "from": [6.3, 2.7], "via": [6.75, 2.55], "to": [7.2, 2.4], "label": "Contre-amorti au ras de la bande" },
+          { "from": [6.3, 3.5], "via": [9.6, 4.6], "to": [12.6, 4.8], "label": "Lift au fond si le volant est bas" }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 40, "rest": 20, "sets": 6 },
+          "steps": [
+            "Se placer tout près du filet, raquette haute, quelques volants dans la main libre.",
+            "Lancer un volant juste au-dessus du filet et le renvoyer doucement : il passe au ras du filet et retombe juste derrière.",
+            "Alterner coup droit et revers. Ramasser les volants entre les séries."
+          ],
+          "keyPoints": "Prise souple, poignet calme : on accompagne le volant, on ne le frappe pas. Le prendre le plus haut possible, près de la bande."
+        },
+        "intermediate": {
+          "timer": { "effort": 40, "rest": 20, "sets": 8 },
+          "steps": [
+            "Tout près du filet, raquette haute. Lancer le volant à des hauteurs différentes, à gauche et à droite.",
+            "Au-dessus du filet : le frapper vers le bas (kill). Juste en dessous : le renvoyer court. Plus bas : lift, haut au fond.",
+            "Un petit pas en arrière après chaque frappe, puis relancer. Ramasser entre les séries."
+          ],
+          "keyPoints": "Décider vite selon la hauteur du volant. Le kill est un petit geste sec vers le bas, sans toucher le filet."
+        },
+        "advanced": {
+          "timer": { "effort": 30, "rest": 20, "sets": 10 },
+          "steps": [
+            "Se placer un pas en arrière du filet. Lancer le volant un peu loin devant soi, puis le rejoindre en fente.",
+            "Le renvoyer court en le tranchant (la raquette glisse sur le côté du volant pour le faire tourner), droit ou croisé.",
+            "Poser des cibles juste derrière le filet, de l’autre côté (boîte, volants), et compter les réussites."
+          ],
+          "keyPoints": "Le volant tranché tourne et devient dur à relever. Rester bas dans la fente, raquette devant, buste droit."
+        }
+      }
+    },
+    {
+      "id": "clear-drop-smash",
+      "name": "Dégagé, amorti, smash",
+      "goal": "Les trois frappes du fond de court : dégagé (haut et jusqu’au fond), amorti (court, juste derrière le filet) et smash (fort, vers le bas).",
+      "theme": "rear-court",
+      "players": { "min": 2, "max": 4 },
+      "groupSetup": "À 4 : deux paires, chacune sur une moitié de terrain dans la longueur. À 3 : on tourne à chaque série, le troisième ramasse les volants.",
+      "equipment": "1 à 2 boîtes de volants",
+      "roles": [
+        { "id": "player", "name": "Joueur", "initial": "J" },
+        { "id": "feeder", "name": "Relanceur", "initial": "R" }
+      ],
+      "diagram": {
+        "players": [
+          { "role": "player", "at": [3.8, 3.05] },
+          { "role": "feeder", "at": [8.9, 3.05] }
+        ],
+        "rally": [
+          { "hitter": 1, "from": [8.9, 3.05], "to": [1.6, 2.3], "type": "lift", "label": "Volant long" },
+          { "hitter": 0, "from": [1.6, 2.3], "to": [8.6, 3.5], "label": "Dégagé, amorti ou smash" },
+          { "hitter": 1, "from": [8.6, 3.5], "to": [1.6, 4.0], "type": "lift", "label": "Lift" }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 30, "rest": 30, "sets": 6 },
+          "steps": [
+            "Le joueur se place au centre de son demi-terrain ; le relanceur en face, avec les volants.",
+            "Le relanceur sert long (volant haut qui retombe au fond, chez le joueur), un volant neuf à chaque fois.",
+            "Le joueur enchaîne dans l’ordre : dégagé, amorti, dégagé, smash, et revient au centre après chaque frappe.",
+            "On inverse les rôles à chaque série."
+          ],
+          "keyPoints": "Se placer derrière le volant, bras armé tôt, frapper haut devant soi. La qualité de frappe avant la vitesse."
+        },
+        "intermediate": {
+          "timer": { "effort": 40, "rest": 20, "sets": 8 },
+          "steps": [
+            "Le joueur au centre de son demi-terrain ; le relanceur en face, avec les volants. Il sert long pour commencer.",
+            "Le relanceur renvoie chaque frappe par un lift : un volant haut, toujours au fond chez le joueur.",
+            "Le joueur choisit dégagé, amorti ou smash, avec la même préparation pour que le relanceur ne devine pas.",
+            "Retour au centre après chaque frappe. On inverse les rôles à chaque série."
+          ],
+          "keyPoints": "Même préparation pour les trois coups : l’adversaire ne doit rien lire. Revenir au centre avant que le volant redescende."
+        },
+        "advanced": {
+          "timer": { "effort": 30, "rest": 30, "sets": 10 },
+          "steps": [
+            "Le relanceur envoie les volants très vite, l’un après l’autre (multivolants), au fond côté coup droit et côté revers.",
+            "Le joueur alterne amorti rapide, smash et smash sauté. Si un volant revient court, il monte au filet le frapper.",
+            "30 s à fond, 30 s de récup. On inverse les rôles à chaque série."
+          ],
+          "keyPoints": "Revenir du fond avec un ciseau après la frappe pour repartir vers l’avant. Smash en avançant, au corps ou dans le couloir."
+        }
+      }
+    },
+    {
+      "id": "high-low",
+      "name": "Haut / bas",
+      "goal": "Un joueur ne joue que des frappes hautes (au-dessus de la tête), l’autre que des frappes basses (sous la ceinture). Le haut attaque, le bas défend et relève.",
+      "theme": "rear-court",
+      "players": { "min": 2, "max": 4 },
+      "groupSetup": "À 4 : deux paires, chacune sur une moitié de terrain dans la longueur. À 3 : on tourne à chaque série, le troisième ramasse les volants.",
+      "equipment": "Quelques volants",
+      "roles": [
+        { "id": "high", "name": "Joueur haut", "initial": "H" },
+        { "id": "low", "name": "Joueur bas", "initial": "B" }
+      ],
+      "diagram": {
+        "players": [
+          { "role": "high", "at": [3.6, 3.05] },
+          { "role": "low", "at": [9.4, 3.05] }
+        ],
+        "rally": [
+          { "hitter": 1, "from": [9.4, 3.05], "to": [2.0, 2.6], "type": "lift", "label": "Lift ou contre-amorti" },
+          { "hitter": 0, "from": [2.0, 2.6], "to": [10.2, 1.4], "type": "smash", "label": "Dégagé, amorti ou smash" },
+          { "hitter": 1, "from": [10.2, 1.4], "to": [5.6, 4.6], "type": "net", "label": "Lift ou contre-amorti" }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 45, "rest": 15, "sets": 6 },
+          "steps": [
+            "Un joueur de chaque côté du filet, chacun au centre de son demi-terrain.",
+            "Le joueur haut joue dégagés et amortis. Le joueur bas renvoie en lift (haut, au fond) ou en amorti au filet.",
+            "Échange coopératif : on cherche la régularité. On inverse les rôles à chaque série."
+          ],
+          "keyPoints": "Joueur haut : se placer derrière le volant. Joueur bas : lifter haut et long pour laisser le temps de se replacer."
+        },
+        "intermediate": {
+          "timer": { "effort": 40, "rest": 20, "sets": 8 },
+          "steps": [
+            "Un joueur de chaque côté du filet, chacun au centre de son demi-terrain.",
+            "Le joueur haut joue dégagés, amortis et smashs, avec la même préparation pour les trois.",
+            "Le joueur bas défend les smashs et renvoie en lift ou juste derrière le filet (contre-amorti).",
+            "Chacun cherche à faire courir l’autre aux 4 coins. On inverse les rôles à chaque série."
+          ],
+          "keyPoints": "Joueur haut : même préparation pour les trois frappes. Joueur bas : revenir au centre après chaque frappe, raquette devant."
+        },
+        "advanced": {
+          "timer": { "effort": 30, "rest": 30, "sets": 10 },
+          "steps": [
+            "Un joueur de chaque côté du filet. On joue les points : le haut gagne en attaquant, le bas en le poussant à la faute.",
+            "Le haut varie amorti tranché, smash et smash sauté ; le bas contre-amortit ou lifte croisé (en diagonale).",
+            "30 s à fond, 30 s de récup. On inverse les rôles à chaque série."
+          ],
+          "keyPoints": "Joueur haut : ciseau après chaque frappe du fond pour repartir vers l’avant. Joueur bas : défendre croisé pour allonger les déplacements."
+        }
+      }
+    },
+    {
+      "id": "half-court-singles",
+      "name": "Simple en demi-terrain",
+      "goal": "Un simple sur la moitié du terrain dans la longueur : on ne peut faire courir l’autre que vers l’avant et l’arrière. Travaille la profondeur et la construction du point.",
+      "theme": "rear-court",
+      "players": { "min": 2, "max": 4 },
+      "groupSetup": "À 4 : deux matchs en même temps, un par moitié de terrain. À 3 : le gagnant de la série reste, le perdant sort.",
+      "equipment": "Quelques volants",
+      "diagram": {
+        "players": [
+          { "at": [4.0, 1.75] },
+          { "at": [9.4, 1.75] }
+        ],
+        "rally": [
+          { "hitter": 0, "from": [4.0, 1.75], "to": [12.3, 1.3], "type": "serve", "label": "Service long" },
+          { "hitter": 1, "from": [12.3, 1.3], "to": [1.0, 2.4] },
+          { "hitter": 0, "from": [1.0, 2.4], "to": [8.2, 1.1] }
+        ],
+        "zones": [
+          { "x": 0.0, "y": 0.46, "width": 13.4, "height": 2.59, "label": "Zone de jeu" }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 60, "rest": 30, "sets": 6 },
+          "steps": [
+            "On coupe le terrain en deux dans la longueur (ligne centrale) : un joueur de chaque côté du filet, sur la même moitié.",
+            "Échanges coopératifs en dégagés et amortis, en revenant au centre de sa zone après chaque frappe.",
+            "Objectif : des échanges de 10 frappes."
+          ],
+          "keyPoints": "Revenir au centre de sa zone après chaque frappe. Alterner long et court pour déplacer l’autre."
+        },
+        "intermediate": {
+          "timer": { "effort": 60, "rest": 30, "sets": 8 },
+          "steps": [
+            "Sur une moitié du terrain dans la longueur (ligne centrale), un joueur de chaque côté du filet.",
+            "On joue les points ; chaque échange commence par un service long (haut, au fond).",
+            "Construire le point : faire courir l’autre devant et derrière avant d’attaquer. 60 s de jeu, 30 s de récup."
+          ],
+          "keyPoints": "Le demi-terrain oblige à jouer dans la longueur : chercher la profondeur et le filet."
+        },
+        "advanced": {
+          "timer": { "effort": 60, "rest": 30, "sets": 10 },
+          "steps": [
+            "Sur une moitié du terrain dans la longueur, points à vitesse de match ; chaque échange commence par un service long.",
+            "Contrainte : pas de smash avant la 4e frappe de l’échange, pour obliger à construire.",
+            "Le score continue d’une série à l’autre. 60 s de jeu, 30 s de récup."
+          ],
+          "keyPoints": "Attaquer seulement sur un volant court ou mal placé. Le replacement au centre décide de la qualité de la frappe suivante."
+        }
+      }
+    },
+    {
+      "id": "rear-court-shadow",
+      "name": "Shadow arrière et frappes à vide",
+      "goal": "Shadow (déplacement sans volant) vers les deux coins du fond : on mime la frappe au-dessus de la tête, puis on revient au centre.",
+      "theme": "rear-court",
+      "players": { "min": 1, "max": 4 },
+      "groupSetup": "À plusieurs : un joueur par moitié de terrain dans la longueur, ou on tourne à chaque série.",
+      "equipment": "Une raquette",
+      "diagram": {
+        "players": [
+          { "at": [4.2, 3.05] }
+        ],
+        "moves": [
+          { "from": [3.8, 2.7], "to": [0.9, 0.9], "label": "Vers le coin du fond, puis retour au centre" },
+          { "from": [3.8, 3.4], "to": [0.9, 5.2], "label": "Vers le coin du fond, puis retour au centre" }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 30, "rest": 30, "sets": 6 },
+          "steps": [
+            "Partir du centre de son demi-terrain, en position d’attente : pieds écartés, genoux fléchis, raquette devant.",
+            "Reculer en pas chassés (les pieds se rapprochent sans se croiser) vers un coin du fond et mimer un dégagé.",
+            "Revenir au centre. Alterner coin coup droit et coin revers, sans se presser."
+          ],
+          "keyPoints": "Se placer derrière le volant imaginé, épaule non frappante vers le filet. Finir le geste avant de revenir."
+        },
+        "intermediate": {
+          "timer": { "effort": 30, "rest": 20, "sets": 10 },
+          "steps": [
+            "Partir du centre, en position d’attente. Choisir un coin du fond au hasard, mimer un dégagé, un amorti ou un smash.",
+            "Reculer en pas croisés et finir par un ciseau : à la frappe, la jambe arrière passe devant et relance vers l’avant.",
+            "Revenir au centre sans s’arrêter. 30 s à vitesse de match, 20 s de récup."
+          ],
+          "keyPoints": "Le ciseau ramène vers l’avant : la jambe arrière passe devant à la frappe. Revenir au centre sans s’arrêter."
+        },
+        "advanced": {
+          "timer": { "effort": 20, "rest": 25, "sets": 12 },
+          "steps": [
+            "Partir du centre, en position d’attente, et aller vers les coins du fond à vitesse maximale.",
+            "Coin coup droit : smash sauté. Coin revers : tour de tête (frappe au-dessus de la tête, côté revers) ou revers.",
+            "Revenir au centre et repartir aussitôt. 20 s à fond, 25 s de récup."
+          ],
+          "keyPoints": "Sauter vers le volant, pas en arrière. Retomber équilibré pour repartir aussitôt : c’est le replacement qui fait gagner le point."
+        }
+      }
+    },
+    {
+      "id": "overhead-self-feed",
+      "name": "Autolancer : smash et amorti",
+      "goal": "Seul au fond du court, on se lance le volant au-dessus de la tête pour travailler les frappes hautes : dégagé, amorti, smash.",
+      "theme": "rear-court",
+      "players": { "min": 1, "max": 4 },
+      "groupSetup": "À plusieurs : alignés au fond du court, un joueur par couloir, et tout le monde frappe dans le même sens.",
+      "equipment": "1 boîte de volants, 2 cibles (facultatif)",
+      "diagram": {
+        "players": [
+          { "at": [2.2, 3.05] }
+        ],
+        "shots": [
+          { "from": [2.4, 2.8], "via": [6.7, 2.4], "to": [10.0, 2.0], "label": "Smash" },
+          { "from": [2.4, 3.4], "via": [6.7, 3.9], "to": [7.6, 4.3], "label": "Amorti" }
+        ],
+        "targets": [
+          { "x": 9.6, "y": 1.6, "width": 0.8, "height": 0.8 },
+          { "x": 7.2, "y": 3.9, "width": 0.8, "height": 0.8 }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 40, "rest": 20, "sets": 6 },
+          "steps": [
+            "Au fond du court, de profil (épaule libre vers le filet), quelques volants dans la main libre.",
+            "Lancer le volant haut, au-dessus de l’épaule côté raquette, et le frapper en dégagé : haut, jusqu’au fond d’en face.",
+            "Puis alterner dégagé et amorti (volant qui retombe juste derrière le filet). Ramasser entre les séries."
+          ],
+          "keyPoints": "Lancer assez haut pour avoir le temps de s’armer. Coude haut, bras libre pointé vers le volant, frapper devant le corps."
+        },
+        "intermediate": {
+          "timer": { "effort": 40, "rest": 20, "sets": 8 },
+          "steps": [
+            "De profil au fond du court, volants dans la main libre. Lancer, armer le bras, smasher vers le milieu d’en face.",
+            "Alterner smash et amorti, avec exactement la même préparation.",
+            "Viser deux cibles : une à mi-court pour le smash, une près du filet pour l’amorti. Ramasser entre les séries."
+          ],
+          "keyPoints": "Le smash part vers le bas : frapper devant soi, poignet relâché qui fouette. L’amorti ralentit au dernier moment, avec le même geste."
+        },
+        "advanced": {
+          "timer": { "effort": 30, "rest": 30, "sets": 10 },
+          "steps": [
+            "Lancer le volant un peu en arrière de soi, reculer d’un pas croisé, puis frapper en sautant.",
+            "Choisir après le lancer : smash droit ou croisé, ou amorti rapide tranché (le volant tourne et tombe vite).",
+            "Après chaque frappe, ciseau puis deux pas vers l’avant, comme en match."
+          ],
+          "keyPoints": "Le saut reste équilibré : retomber prêt à repartir vers l’avant. La vitesse vient du fouetté, pas des épaules."
+        }
+      }
+    },
+    {
+      "id": "continuous-flat-defense",
+      "name": "Défense à plat en continu",
+      "goal": "L’attaquant frappe depuis le fond, le défenseur renvoie sans arrêt. Travaille la défense : être prêt, raquette devant, et placer son renvoi.",
+      "theme": "defense",
+      "players": { "min": 2, "max": 4 },
+      "groupSetup": "À 3 : deux attaquants qui alternent les frappes contre un défenseur. À 4 : deux paires, chacune sur une moitié de terrain dans la longueur.",
+      "equipment": "1 boîte de volants",
+      "roles": [
+        { "id": "attacker", "name": "Attaquant", "initial": "A" },
+        { "id": "defender", "name": "Défenseur", "initial": "D" }
+      ],
+      "diagram": {
+        "players": [
+          { "role": "attacker", "at": [2.5, 3.05] },
+          { "role": "defender", "at": [10.6, 3.1] }
+        ],
+        "rally": [
+          { "hitter": 0, "from": [2.5, 3.05], "to": [10.0, 2.6], "type": "smash", "label": "Smash / drive" },
+          { "hitter": 1, "from": [10.0, 2.6], "to": [3.2, 3.7], "type": "drive", "label": "Défense à plat" },
+          { "hitter": 0, "from": [3.2, 3.7], "to": [10.2, 3.7], "type": "drive", "label": "Smash / drive" },
+          { "hitter": 1, "from": [10.2, 3.7], "to": [3.0, 2.5], "type": "drive", "label": "Défense à plat" }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 30, "rest": 30, "sets": 6 },
+          "steps": [
+            "L’attaquant se place au fond de son terrain, le défenseur au centre du sien, en face.",
+            "L’attaquant smashe à mi-vitesse ; le défenseur renvoie haut et long, au centre, pour que l’attaquant puisse resmasher.",
+            "Échange continu : 30 s, puis 30 s de récup. On inverse les rôles à chaque série."
+          ],
+          "keyPoints": "Être prêt avant chaque frappe : appuis fléchis, raquette devant. La précision passe avant la vitesse."
+        },
+        "intermediate": {
+          "timer": { "effort": 45, "rest": 15, "sets": 10 },
+          "steps": [
+            "L’attaquant au fond de son terrain, le défenseur au centre du sien. L’attaquant frappe en smash ou en drive (à plat, rapide).",
+            "Le défenseur défend à plat : raquette devant la poitrine, il renvoie le volant tendu, sans le remonter.",
+            "45 s d’échange continu, 15 s de récup. On inverse les rôles à chaque série."
+          ],
+          "keyPoints": "Défenseur : appuis fléchis, raquette devant la poitrine, défense en revers. Attaquant : viser le corps ou les couloirs, pas le centre."
+        },
+        "advanced": {
+          "timer": { "effort": 30, "rest": 20, "sets": 12 },
+          "steps": [
+            "L’attaquant au fond, le défenseur au centre, en face. L’attaquant alterne smash, drive et amorti, en visant le corps.",
+            "Le défenseur choisit sa réponse : bloc (renvoi court, juste derrière le filet), drive à plat ou lift long croisé.",
+            "30 s à fond, 20 s de récup. On inverse les rôles à chaque série."
+          ],
+          "keyPoints": "Défense en revers devant la poitrine pour couvrir le corps. Smash moyen : on reprend l’attaque à plat. Smash fort : bloc ou lift croisé."
+        }
+      }
+    },
+    {
+      "id": "midcourt-drives",
+      "name": "Drives à mi-court",
+      "goal": "Échanges de drives : frappes à plat et rapides, qui passent juste au-dessus du filet. Travaille les réflexes et la défense à mi-court.",
+      "theme": "defense",
+      "players": { "min": 2, "max": 4 },
+      "groupSetup": "À 3 : deux contre un, le joueur seul couvre toute la largeur. À 4 : en double, deux contre deux à mi-court.",
+      "equipment": "Quelques volants",
+      "diagram": {
+        "players": [
+          { "at": [4.6, 3.05] },
+          { "at": [8.8, 3.05] }
+        ],
+        "rally": [
+          { "hitter": 0, "from": [4.6, 3.05], "to": [8.4, 2.7], "type": "drive", "label": "Drive à plat" },
+          { "hitter": 1, "from": [8.4, 2.7], "to": [5.0, 3.4], "type": "drive", "label": "Drive à plat" },
+          { "hitter": 0, "from": [5.0, 3.4], "to": [8.4, 3.6], "type": "drive", "label": "Drive à plat" },
+          { "hitter": 1, "from": [8.4, 3.6], "to": [5.0, 2.6], "type": "drive", "label": "Drive à plat" }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 30, "rest": 30, "sets": 6 },
+          "steps": [
+            "Un joueur de chaque côté du filet, à mi-court (à mi-chemin entre la ligne de service court et le fond).",
+            "On s’échange des drives à vitesse moyenne, au centre du terrain, raquette haute devant soi.",
+            "Objectif : 10 drives sans faute, puis on accélère un peu."
+          ],
+          "keyPoints": "Raquette haute devant le corps, prise raccourcie. Frapper devant soi, coude levé, petit geste."
+        },
+        "intermediate": {
+          "timer": { "effort": 40, "rest": 20, "sets": 8 },
+          "steps": [
+            "Un joueur de chaque côté du filet, à mi-court. Drives rapides, en variant coup droit et revers.",
+            "Dès qu’un volant monte trop, celui d’en face l’intercepte en le frappant vers le bas.",
+            "40 s d’échange, 20 s de récup."
+          ],
+          "keyPoints": "Prise raccourcie, raquette devant après chaque frappe. Le revers se pousse avec le pouce, devant le corps, pas sur le côté."
+        },
+        "advanced": {
+          "timer": { "effort": 30, "rest": 20, "sets": 12 },
+          "steps": [
+            "Un joueur de chaque côté, à mi-court. Drives à pleine vitesse, vers le corps et les couloirs (bandes sur les côtés).",
+            "Glisser parfois un drive amorti (frappe retenue qui tombe juste derrière le filet) pour casser le rythme.",
+            "Le premier qui lève le volant perd l’échange. 30 s à fond, 20 s de récup."
+          ],
+          "keyPoints": "Rester bas et compact, frapper tôt. Changer de rythme plutôt que de frapper toujours plus fort."
+        }
+      }
+    },
+    {
+      "id": "defense-shadow",
+      "name": "Shadow défensif",
+      "goal": "Shadow défensif (sans volant) : on imagine des smashs et on mime la défense. Travaille la position basse et les pas de côté.",
+      "theme": "defense",
+      "players": { "min": 1, "max": 4 },
+      "groupSetup": "À plusieurs : un joueur par moitié de terrain dans la longueur, ou on tourne à chaque série.",
+      "equipment": "Une raquette",
+      "diagram": {
+        "players": [
+          { "at": [4.4, 3.05] }
+        ],
+        "moves": [
+          { "from": [4.4, 2.6], "to": [4.4, 1.0], "label": "Pas de côté pour défendre, puis retour" },
+          { "from": [4.4, 3.5], "to": [4.4, 5.1], "label": "Pas de côté pour défendre, puis retour" },
+          { "from": [4.9, 3.05], "to": [5.9, 3.05], "label": "Pas en avant pour bloquer, puis retour" }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 30, "rest": 30, "sets": 6 },
+          "steps": [
+            "Au centre de son demi-terrain, en position de défense : pieds larges, genoux fléchis, raquette devant.",
+            "Un pas de côté vers la droite ou la gauche, mimer la défense d’un smash imaginé, revenir.",
+            "Alterner les côtés à vitesse moyenne."
+          ],
+          "keyPoints": "Raquette devant le corps, pas au-dessus de la tête. Un seul pas de côté suffit le plus souvent."
+        },
+        "intermediate": {
+          "timer": { "effort": 30, "rest": 20, "sets": 10 },
+          "steps": [
+            "Au centre, en position de défense (pieds larges, genoux fléchis). Défenses au hasard : coup droit, revers ou au corps.",
+            "Ajouter le bloc : petit pas en avant, raquette tendue, comme pour renvoyer le smash juste derrière le filet.",
+            "30 s à vitesse de match, 20 s de récup."
+          ],
+          "keyPoints": "Prise revers en attente : la plupart des smashs arrivent côté revers ou au corps. Geste court, au poignet."
+        },
+        "advanced": {
+          "timer": { "effort": 20, "rest": 20, "sets": 12 },
+          "steps": [
+            "Au centre, en position de défense. Après chaque défense, un pas en avant et un drive à vide : c’est la contre-attaque.",
+            "Changer de côté sans se relever : rester bas pendant toute la série.",
+            "20 s à vitesse maximale, 20 s de récup."
+          ],
+          "keyPoints": "Rester bas entre les défenses : se relever coûte un temps. Contre-attaquer dès que le volant imaginé arrive à plat."
+        }
+      }
+    },
+    {
+      "id": "short-serve-target",
+      "name": "Service court : 20 en cible",
+      "goal": "Seul avec une boîte de volants, on sert court vers une cible. Le service court rase le filet et tombe juste derrière la ligne de service d’en face.",
+      "theme": "serve",
+      "players": { "min": 1, "max": 4 },
+      "groupSetup": "À plusieurs : chacun sa boîte de volants, deux serveurs en même temps (un par côté du terrain), les autres ramassent.",
+      "equipment": "1 boîte de volants, 1 cible, 1 ficelle (facultatif)",
+      "diagram": {
+        "players": [
+          { "at": [4.3, 3.7] }
+        ],
+        "shots": [
+          { "from": [4.5, 3.6], "via": [6.7, 2.9], "to": [8.95, 2.75], "label": "Service court" }
+        ],
+        "targets": [
+          { "x": 8.68, "y": 2.45, "width": 0.5, "height": 0.6 }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 45, "rest": 15, "sets": 6 },
+          "steps": [
+            "Poser une cible (boîte, serviette) juste derrière la ligne de service court, dans le carré de service en diagonale.",
+            "Servir court en revers : le volant passe au ras du filet et retombe sur la cible.",
+            "Objectif : 10 volants dans la cible sur l’ensemble des séries. Ramasser entre les séries."
+          ],
+          "keyPoints": "Prise de revers courte, poignet ferme : pousser le volant plutôt que le frapper. Le volant doit redescendre dès le filet passé."
+        },
+        "intermediate": {
+          "timer": { "effort": 45, "rest": 15, "sets": 6 },
+          "steps": [
+            "Cible juste derrière la ligne de service court d’en face. Servir une fois du carré droit, une fois du gauche.",
+            "Tendre une ficelle 10 cm au-dessus du filet : chaque volant doit passer dessous.",
+            "Objectif : 20 volants dans la cible sur l’ensemble des séries."
+          ],
+          "keyPoints": "Même routine avant chaque service : position, respiration, regard sur la cible. La régularité avant tout."
+        },
+        "advanced": {
+          "timer": { "effort": 45, "rest": 15, "sets": 8 },
+          "steps": [
+            "Deux cibles en face, une au T (coin intérieur du carré) et une près du couloir. La ficelle reste au-dessus du filet.",
+            "Alterner service court et flick : même geste, mais un coup de poignet envoie le volant au-dessus du receveur.",
+            "Objectif : 20 services réussis (cible touchée ou flick au fond) sur l’ensemble des séries."
+          ],
+          "keyPoints": "Le geste ne doit rien trahir : même prise, même armé pour le court et le flick. Le flick part d’un simple coup de poignet."
+        }
+      }
+    },
+    {
+      "id": "serve-and-return",
+      "name": "Service et retour de service",
+      "goal": "Le début du point en double : un joueur sert, l’autre attaque le service dès le retour. Travaille le service et la prise d’initiative.",
+      "theme": "serve",
+      "players": { "min": 2, "max": 4 },
+      "groupSetup": "À 3 : le troisième attend derrière le relanceur et prend sa place à chaque série. À 4 : en double, les partenaires jouent la 3e et la 4e frappe.",
+      "equipment": "1 boîte de volants",
+      "roles": [
+        { "id": "server", "name": "Serveur", "initial": "S" },
+        { "id": "receiver", "name": "Receveur", "initial": "R" }
+      ],
+      "diagram": {
+        "players": [
+          { "role": "server", "at": [4.3, 3.7] },
+          { "role": "receiver", "at": [9.3, 2.4] }
+        ],
+        "rally": [
+          { "hitter": 0, "from": [4.3, 3.7], "to": [8.9, 2.6], "type": "serve", "label": "Service" },
+          { "hitter": 1, "from": [8.9, 2.6], "to": [5.3, 4.9], "label": "Retour" },
+          { "hitter": 0, "from": [5.3, 4.9], "to": [11.6, 1.4], "type": "lift", "label": "3e frappe" }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 40, "rest": 20, "sets": 6 },
+          "steps": [
+            "Le serveur sert depuis son carré de service ; le receveur se place en face, dans le carré en diagonale.",
+            "Le serveur alterne service court et long. Le receveur, raquette haute, renvoie au filet ou en lift (haut, au fond).",
+            "On s’arrête après le retour, un volant neuf à chaque fois. On inverse les rôles à chaque série."
+          ],
+          "keyPoints": "Receveur : appui avant, raquette haute, prêt à bondir. Serveur : même préparation pour le court et le long."
+        },
+        "intermediate": {
+          "timer": { "effort": 40, "rest": 20, "sets": 8 },
+          "steps": [
+            "Serveur dans son carré, receveur en face, en diagonale. Le serveur mélange service court, service long et au corps.",
+            "Le receveur frappe vers le bas tout service trop haut ; sinon, il renvoie au filet ou pousse dans les coins.",
+            "Le serveur joue la 3e frappe, puis on recommence. On inverse les rôles à chaque série."
+          ],
+          "keyPoints": "Receveur : attaquer le volant le plus tôt possible. Serveur : se préparer à la 3e frappe dès le service parti."
+        },
+        "advanced": {
+          "timer": { "effort": 45, "rest": 15, "sets": 10 },
+          "steps": [
+            "Serveur dans son carré, receveur en diagonale. Le serveur cache son intention : court, flick (rapide, au fond) ou au corps.",
+            "Le receveur se place selon le serveur : très avancé s’il sert surtout court, un peu plus reculé sinon.",
+            "On joue jusqu’à la 4e frappe, puis on recommence. On inverse les rôles à chaque série."
+          ],
+          "keyPoints": "Les 3 premières frappes décident souvent du point en double. Prendre l’initiative dès le retour."
+        }
+      }
+    },
+    {
+      "id": "long-serve-target",
+      "name": "Service long : fond du court",
+      "goal": "Seul avec une boîte de volants, on sert long : le volant monte très haut et retombe dans le dernier mètre d’en face. C’est le service du simple.",
+      "theme": "serve",
+      "players": { "min": 1, "max": 4 },
+      "groupSetup": "À plusieurs : deux serveurs en même temps, un par carré de service, et les autres ramassent au fond puis prennent leur place.",
+      "equipment": "1 boîte de volants, 1 cible (facultatif)",
+      "diagram": {
+        "players": [
+          { "at": [4.0, 2.3] }
+        ],
+        "shots": [
+          { "from": [4.2, 2.4], "via": [8.5, 3.5], "to": [12.9, 4.1], "label": "Service long, qui retombe à la verticale" }
+        ],
+        "targets": [
+          { "x": 12.4, "y": 3.4, "width": 0.9, "height": 1.2 }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 45, "rest": 15, "sets": 6 },
+          "steps": [
+            "Se placer dans son carré de service, près de la ligne de service court, pied avant tourné vers le fond d’en face.",
+            "Servir long en coup droit : le volant monte très haut et retombe à la verticale au fond du carré en diagonale.",
+            "Objectif : 10 volants dans le dernier mètre sur l’ensemble des séries. Ramasser entre les séries."
+          ],
+          "keyPoints": "Lâcher le volant devant soi, côté raquette, et frapper de bas en haut en transférant le poids vers l’avant. Finir la raquette au-dessus de l’épaule opposée."
+        },
+        "intermediate": {
+          "timer": { "effort": 45, "rest": 15, "sets": 8 },
+          "steps": [
+            "Près de la ligne de service court, servir une fois du carré droit, une fois du gauche, en visant le milieu puis le couloir.",
+            "Le volant doit tomber dans le dernier mètre, sans sortir.",
+            "Objectif : 20 services réussis sur l’ensemble des séries."
+          ],
+          "keyPoints": "Un service long trop court se fait smasher : mieux vaut un peu trop haut que trop court. Même routine avant chaque service."
+        },
+        "advanced": {
+          "timer": { "effort": 45, "rest": 15, "sets": 8 },
+          "steps": [
+            "Poser une cible au milieu du fond et une dans le coin du couloir, en face.",
+            "Mélanger service long haut et flick en revers : le geste du service court, mais le volant part tendu au fond.",
+            "Annoncer sa cible avant de servir. Objectif : 8 sur 10 dans la cible annoncée."
+          ],
+          "keyPoints": "Le flick passe juste hors de portée du receveur. Même préparation que pour le service court : rien ne doit trahir le service long."
+        }
+      }
+    },
+    {
+      "id": "attack-defense-rotation",
+      "name": "Rotation attaque / défense",
+      "goal": "Les placements du double : la paire qui attaque se met l’un devant l’autre, celle qui défend côte à côte. On apprend à changer de formation au bon moment.",
+      "theme": "doubles",
+      "players": { "min": 4, "max": 4 },
+      "equipment": "1 boîte de volants (chaque défenseur en garde quelques-uns)",
+      "roles": [
+        { "id": "attacker", "name": "Attaquant", "initial": "A" },
+        { "id": "defender", "name": "Défenseur", "initial": "D" }
+      ],
+      "diagram": {
+        "players": [
+          { "role": "attacker", "at": [2.2, 3.05] },
+          { "role": "attacker", "at": [5.4, 3.05] },
+          { "role": "defender", "at": [9.6, 1.6] },
+          { "role": "defender", "at": [9.6, 4.5] }
+        ],
+        "rally": [
+          { "hitter": 0, "from": [2.2, 3.05], "to": [9.3, 1.9], "type": "smash", "label": "Smash" },
+          { "hitter": 2, "from": [9.3, 1.9], "to": [2.4, 4.6], "type": "lift", "label": "Lift de défense" },
+          { "hitter": 0, "from": [2.4, 4.6], "to": [9.4, 4.2], "type": "smash", "label": "Smash" }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 45, "rest": 30, "sets": 8 },
+          "steps": [
+            "Deux contre deux. Les attaquants se placent l’un devant l’autre ; les défenseurs côte à côte, chacun sur sa moitié.",
+            "Les défenseurs renvoient chaque volant haut. L’attaquant du fond smashe à mi-vitesse, celui de devant prend les volants courts.",
+            "Quand un échange s’arrête, un défenseur relance un volant neuf. On inverse attaquants et défenseurs à chaque série."
+          ],
+          "keyPoints": "En attaque : l’un devant l’autre. En défense : côte à côte, raquettes devant. Annoncer « à toi », « à moi »."
+        },
+        "intermediate": {
+          "timer": { "effort": 40, "rest": 20, "sets": 10 },
+          "steps": [
+            "Deux contre deux, mêmes placements au départ. Les défenseurs relancent un volant neuf, haut, dès qu’un échange s’arrête.",
+            "Dès qu’une paire doit renvoyer haut, elle passe côte à côte ; l’autre passe l’un devant l’autre et attaque.",
+            "40 s d’échanges courts enchaînés, 20 s de récup."
+          ],
+          "keyPoints": "Changer de formation dès que le volant monte ou descend, pas après. Le joueur de devant tue tout ce qui revient court."
+        },
+        "advanced": {
+          "timer": { "effort": 30, "rest": 30, "sets": 12 },
+          "steps": [
+            "Deux contre deux, échanges à vitesse de match, un volant neuf dès qu’un point s’arrête.",
+            "Les défenseurs contre-attaquent à plat pour reprendre l’attaque ; le joueur de devant intercepte tout volant à plat.",
+            "30 s à fond, 30 s de récup. On inverse attaquants et défenseurs à chaque série."
+          ],
+          "keyPoints": "Communiquer en permanence. En défense, viser les trous entre les attaquants pour reprendre l’initiative."
+        }
+      }
+    },
+    {
+      "id": "two-on-one",
+      "name": "Deux attaquants contre un défenseur",
+      "goal": "Deux attaquants contre un défenseur seul qui couvre tout le terrain. Exigeant pour le défenseur : défense, endurance et précision.",
+      "theme": "doubles",
+      "players": { "min": 3, "max": 4 },
+      "groupSetup": "À 4 : le quatrième remplace le défenseur à chaque série, pour que chacun passe en défense.",
+      "equipment": "1 boîte de volants",
+      "roles": [
+        { "id": "attacker", "name": "Attaquant", "initial": "A" },
+        { "id": "defender", "name": "Défenseur", "initial": "D" }
+      ],
+      "diagram": {
+        "players": [
+          { "role": "attacker", "at": [2.2, 3.05] },
+          { "role": "attacker", "at": [5.4, 3.05] },
+          { "role": "defender", "at": [9.8, 3.05] }
+        ],
+        "rally": [
+          { "hitter": 0, "from": [2.2, 3.05], "to": [9.5, 2.6], "type": "smash", "label": "Smash" },
+          { "hitter": 2, "from": [9.5, 2.6], "to": [1.6, 4.8], "type": "lift", "label": "Défense longue et croisée" },
+          { "hitter": 0, "from": [1.6, 4.8], "to": [9.4, 4.0], "type": "smash", "label": "Smash" },
+          { "hitter": 2, "from": [9.4, 4.0], "to": [5.8, 3.6], "type": "drive", "label": "Défense" },
+          { "hitter": 1, "from": [5.8, 3.6], "to": [8.6, 4.8], "type": "rush", "label": "Interception" }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 30, "rest": 30, "sets": 6 },
+          "steps": [
+            "D’un côté, deux attaquants l’un devant l’autre ; de l’autre, un défenseur seul, au centre.",
+            "Le défenseur renvoie haut ; les attaquants frappent à mi-vitesse pour que l’échange dure.",
+            "On tourne à chaque série : chacun défend une série sur trois."
+          ],
+          "keyPoints": "C’est le défenseur qui travaille : rester bas, raquette devant, remettre haut et long. Attaquants : garder la formation avant-arrière."
+        },
+        "intermediate": {
+          "timer": { "effort": 40, "rest": 20, "sets": 9 },
+          "steps": [
+            "Deux attaquants l’un devant l’autre contre un défenseur seul. À pleine vitesse : le fond smashe, le devant intercepte.",
+            "Le défenseur couvre tout le terrain et renvoie loin des attaquants, de préférence croisé.",
+            "On tourne à chaque série : chacun défend une série sur trois."
+          ],
+          "keyPoints": "Défenseur : défendre croisé pour faire courir l’attaquant du fond. Attaquants : enchaîner sans laisser souffler."
+        },
+        "advanced": {
+          "timer": { "effort": 30, "rest": 30, "sets": 12 },
+          "steps": [
+            "Deux attaquants contre un défenseur seul. Le défenseur contre-attaque à plat, dans les espaces libres, dès qu’il peut.",
+            "Les attaquants échangent leurs places, devant ou derrière, selon les volants.",
+            "On tourne à chaque série : chacun défend une série sur trois."
+          ],
+          "keyPoints": "Défenseur : chercher la contre-attaque, pas seulement la survie. Attaquants : celui de devant ne recule jamais."
+        }
+      }
+    },
+    {
+      "id": "doubles-counter-attack",
+      "name": "Défense à deux et contre-attaque",
+      "goal": "En double, la paire qui défend apprend à ne pas subir : défendre côte à côte, puis reprendre l’attaque dès que possible.",
+      "theme": "doubles",
+      "players": { "min": 4, "max": 4 },
+      "equipment": "1 boîte de volants",
+      "roles": [
+        { "id": "attacker", "name": "Attaquant", "initial": "A" },
+        { "id": "defender", "name": "Défenseur", "initial": "D" }
+      ],
+      "diagram": {
+        "players": [
+          { "role": "attacker", "at": [2.0, 3.05] },
+          { "role": "attacker", "at": [5.3, 3.05] },
+          { "role": "defender", "at": [9.6, 1.6] },
+          { "role": "defender", "at": [9.6, 4.5] }
+        ],
+        "rally": [
+          { "hitter": 0, "from": [2.0, 3.05], "to": [9.3, 1.9], "type": "smash", "label": "Smash" },
+          { "hitter": 2, "from": [9.3, 1.9], "to": [3.8, 4.6], "type": "drive", "label": "Contre-attaque (drive ou bloc)" },
+          { "hitter": 1, "from": [3.8, 4.6], "to": [11.0, 4.5], "type": "lift", "label": "Volant relevé" },
+          { "hitter": 3, "from": [11.0, 4.5], "to": [3.0, 2.0], "type": "smash", "label": "Smash" }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 30, "rest": 30, "sets": 6 },
+          "steps": [
+            "Deux contre deux. Les attaquants l’un devant l’autre, les défenseurs côte à côte.",
+            "Les attaquants attaquent à mi-vitesse ; les défenseurs renvoient haut et long, au centre.",
+            "Un volant neuf dès qu’un point s’arrête. On inverse attaquants et défenseurs à chaque série."
+          ],
+          "keyPoints": "Défense côte à côte, raquettes devant, revers prêt. Chacun couvre son couloir ; le milieu se partage à l’annonce."
+        },
+        "intermediate": {
+          "timer": { "effort": 30, "rest": 30, "sets": 8 },
+          "steps": [
+            "Attaquants l’un devant l’autre, défenseurs côte à côte. Les défenseurs alternent lift long, bloc (court, au filet) et drive.",
+            "Dès qu’un attaquant doit relever le volant, les défenseurs passent à l’attaque.",
+            "Échanges courts, un volant neuf dès qu’un point s’arrête. On inverse à chaque série."
+          ],
+          "keyPoints": "Le bloc au filet oblige l’attaquant de devant à lever : c’est le moment de reprendre l’attaque."
+        },
+        "advanced": {
+          "timer": { "effort": 30, "rest": 30, "sets": 10 },
+          "steps": [
+            "Attaquants l’un devant l’autre, défenseurs côte à côte. Attaque à pleine vitesse : smash et amorti rapide.",
+            "Les défenseurs contre-attaquent dès le premier smash moyen : drive dans les espaces libres ou bloc croisé.",
+            "30 s à fond, 30 s de récup. On inverse attaquants et défenseurs à chaque série."
+          ],
+          "keyPoints": "Défendre en avançant le corps, pas en reculant. Le contre se joue à plat, entre les deux attaquants ou dans le dos du joueur avant."
+        }
+      }
+    },
+    {
+      "id": "front-player-interceptions",
+      "name": "Joueur avant : interceptions",
+      "goal": "Le rôle du joueur de devant en double : couper tous les volants qui passent à plat près du filet et les renvoyer vers le bas.",
+      "theme": "doubles",
+      "players": { "min": 2, "max": 4 },
+      "groupSetup": "À 3 : deux relanceurs en face, qui alternent. À 4 : le quatrième joue au fond derrière le joueur avant, comme en match.",
+      "equipment": "1 à 2 boîtes de volants",
+      "roles": [
+        { "id": "player", "name": "Joueur avant", "initial": "J" },
+        { "id": "feeder", "name": "Relanceur", "initial": "R" }
+      ],
+      "diagram": {
+        "players": [
+          { "role": "player", "at": [5.3, 3.05] },
+          { "role": "feeder", "at": [9.6, 3.05] }
+        ],
+        "rally": [
+          { "hitter": 1, "from": [9.6, 3.05], "to": [5.7, 2.0], "type": "drive", "label": "Volant à plat" },
+          { "hitter": 0, "from": [5.7, 2.0], "to": [8.8, 1.2], "type": "rush", "label": "Interception ou kill" },
+          { "hitter": 1, "from": [9.6, 3.05], "to": [5.7, 4.2], "type": "drive", "label": "Volant à plat" },
+          { "hitter": 0, "from": [5.7, 4.2], "to": [8.8, 4.9], "type": "rush", "label": "Interception ou kill" }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 30, "rest": 30, "sets": 6 },
+          "steps": [
+            "Le joueur avant se place au niveau de la ligne de service court, raquette haute ; le relanceur en face, à mi-court.",
+            "Le relanceur pousse vers lui des volants à plat (tendus, à hauteur de poitrine), à vitesse moyenne.",
+            "Le joueur avant les intercepte vers le bas. On inverse les rôles à chaque série."
+          ],
+          "keyPoints": "Raquette haute devant le visage, prise raccourcie. Frapper tôt, sans armer."
+        },
+        "intermediate": {
+          "timer": { "effort": 30, "rest": 30, "sets": 8 },
+          "steps": [
+            "Le joueur avant au niveau de la ligne de service court ; le relanceur en face, à mi-court.",
+            "Le relanceur enchaîne vite (multivolants) : volants à plat, volants courts au filet, quelques hauts.",
+            "Le joueur avant intercepte à plat et frappe fort vers le bas (kill) tout volant au-dessus du filet.",
+            "Cadence soutenue. On inverse les rôles à chaque série."
+          ],
+          "keyPoints": "Ne pas reculer : le joueur avant reste devant la ligne de service court. Petits pas, raquette toujours haute."
+        },
+        "advanced": {
+          "timer": { "effort": 20, "rest": 30, "sets": 12 },
+          "steps": [
+            "Joueur avant à la ligne de service court, relanceur à mi-court. Cadence maximale : volants à plat à gauche, à droite, au corps.",
+            "Le joueur avant choisit vite : interception, kill, ou il laisse passer un volant trop haut (pour le partenaire du fond).",
+            "20 s à fond, 30 s de récup. On inverse les rôles à chaque série."
+          ],
+          "keyPoints": "Savoir laisser passer est aussi important qu’intercepter. Couper les trajectoires à plat le plus tôt possible."
+        }
+      }
+    },
+    {
+      "id": "rear-player-attack",
+      "name": "Joueur arrière : attaque continue",
+      "goal": "Le rôle du joueur du fond en double : attaquer chaque volant haut, sans jamais rendre l’attaque par un dégagé.",
+      "theme": "doubles",
+      "players": { "min": 2, "max": 4 },
+      "groupSetup": "À 3 : deux relanceurs côte à côte, comme une paire qui défend. À 4 : en plus, un joueur avant devant l’attaquant tue les volants courts.",
+      "equipment": "Quelques volants",
+      "roles": [
+        { "id": "player", "name": "Joueur arrière", "initial": "J" },
+        { "id": "feeder", "name": "Relanceur", "initial": "R" }
+      ],
+      "diagram": {
+        "players": [
+          { "role": "player", "at": [2.0, 3.05] },
+          { "role": "feeder", "at": [9.8, 3.05] }
+        ],
+        "rally": [
+          { "hitter": 1, "from": [9.8, 3.05], "to": [1.3, 1.2], "type": "lift", "label": "Lift défensif au fond" },
+          { "hitter": 0, "from": [1.3, 1.2], "to": [9.3, 3.3], "type": "smash", "label": "Smash ou amorti rapide", "replace": false },
+          { "hitter": 1, "from": [9.3, 3.3], "to": [1.3, 4.9], "type": "lift", "label": "Lift défensif au fond" },
+          { "hitter": 0, "from": [1.3, 4.9], "to": [9.3, 2.8], "type": "smash", "label": "Smash ou amorti rapide" }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 30, "rest": 30, "sets": 6 },
+          "steps": [
+            "Le joueur arrière se place au fond de son terrain ; le relanceur en face, au centre, en position de défense.",
+            "Le relanceur envoie un lift (haut, au fond) ; le joueur arrière smashe vers lui à mi-vitesse.",
+            "Le relanceur relève chaque smash par un nouveau lift et l’échange continue. On inverse les rôles à chaque série."
+          ],
+          "keyPoints": "Se placer derrière le volant à chaque fois, puis frapper en avançant. Viser le milieu du terrain, pas les lignes."
+        },
+        "intermediate": {
+          "timer": { "effort": 30, "rest": 30, "sets": 8 },
+          "steps": [
+            "Joueur arrière au fond, relanceur en face en défense. Le relanceur lifte à droite et à gauche du fond, droit ou croisé.",
+            "Le joueur arrière enchaîne smash, demi-smash (moins fort, plus précis) et amorti rapide, sans jamais dégager.",
+            "Après chaque frappe, il reste au fond, prêt pour la suivante. On inverse les rôles à chaque série."
+          ],
+          "keyPoints": "En double, le joueur arrière ne rend pas l’attaque : jamais de dégagé. Varier la vitesse pour que la défense ne s’installe pas."
+        },
+        "advanced": {
+          "timer": { "effort": 20, "rest": 40, "sets": 10 },
+          "steps": [
+            "Joueur arrière au fond, relanceur en face en défense. Il lifte vite dans les deux coins du fond, sans pause.",
+            "Smash sauté dès que possible, sinon demi-smash ou amorti rapide pour garder l’attaque.",
+            "20 s à fond, 40 s de récup. On inverse les rôles à chaque série."
+          ],
+          "keyPoints": "Garder la puissance jusqu’à la fin de la série : retour rapide derrière le volant en pas chassés, ciseau sur les smashs sautés."
+        }
+      }
+    },
+    {
+      "id": "smash-and-follow",
+      "name": "Smash et suivi au filet",
+      "goal": "Après un smash, l’attaquant avance aussitôt pour tuer le renvoi court au filet. Travaille l’enchaînement smash puis filet.",
+      "theme": "doubles",
+      "players": { "min": 2, "max": 4 },
+      "groupSetup": "À 3 : deux défenseurs côte à côte, l’attaquant smashe sur l’un ou l’autre. À 4 : deux contre deux, le partenaire de l’attaquant tue les blocs.",
+      "equipment": "1 boîte de volants",
+      "roles": [
+        { "id": "attacker", "name": "Attaquant", "initial": "A" },
+        { "id": "defender", "name": "Défenseur", "initial": "D" }
+      ],
+      "diagram": {
+        "players": [
+          { "role": "attacker", "at": [2.4, 3.05] },
+          { "role": "defender", "at": [9.6, 3.05] }
+        ],
+        "rally": [
+          { "hitter": 1, "from": [9.6, 3.05], "to": [2.0, 2.6], "type": "lift", "label": "Lift" },
+          { "hitter": 0, "from": [2.0, 2.6], "to": [9.4, 2.6], "type": "smash", "label": "Smash", "replace": false },
+          { "hitter": 1, "from": [9.4, 2.6], "to": [5.8, 3.7], "type": "net", "label": "Bloc au filet" },
+          { "hitter": 0, "from": [5.8, 3.7], "to": [8.8, 4.4], "type": "rush", "label": "Rush" }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 30, "rest": 30, "sets": 6 },
+          "steps": [
+            "L’attaquant se place au centre de son terrain, le défenseur en face, au centre du sien.",
+            "Le défenseur sert long ; l’attaquant smashe vers lui à vitesse moyenne.",
+            "Le défenseur bloque court (renvoi juste derrière le filet) ; l’attaquant avance et frappe ce volant vers le bas.",
+            "Un volant neuf à chaque fois. On inverse les rôles à chaque série."
+          ],
+          "keyPoints": "Après le smash, avancer tout de suite, raquette haute : le bloc arrive vite. Le défenseur bloque en douceur, sans armer."
+        },
+        "intermediate": {
+          "timer": { "effort": 40, "rest": 20, "sets": 8 },
+          "steps": [
+            "L’attaquant et le défenseur se placent chacun au centre de son terrain, face à face.",
+            "En continu : lift du défenseur, smash, bloc, rush de l’attaquant au filet, puis le défenseur relifte.",
+            "L’attaquant varie smash au corps, smash le long de la ligne et amorti rapide.",
+            "Le défenseur varie bloc droit et bloc croisé. On inverse les rôles à chaque série."
+          ],
+          "keyPoints": "Le smash plonge, le suivi est immédiat. Viser le corps, côté raquette : c’est là que le bloc est le plus difficile."
+        },
+        "advanced": {
+          "timer": { "effort": 30, "rest": 30, "sets": 10 },
+          "steps": [
+            "L’attaquant et le défenseur se placent chacun au centre de son terrain, face à face.",
+            "En continu, à pleine vitesse : lift du défenseur, smash (sauté si possible), bloc, rush au filet.",
+            "Le défenseur peut contre-attaquer en drive (à plat) : l’attaquant doit alors l’intercepter à plat.",
+            "Si l’attaquant renvoie le volant haut, l’échange s’arrête. On inverse les rôles à chaque série."
+          ],
+          "keyPoints": "Garder l’initiative : après un smash, chaque coup part vers le bas. Le défenseur cherche à passer à plat pour reprendre l’attaque."
+        }
+      }
+    },
+    {
+      "id": "six-corner-shadow",
+      "name": "Shadow 6 coins",
+      "goal": "Shadow (sans volant) vers les 6 coins du demi-terrain : 2 au filet, 2 sur les côtés, 2 au fond. Le déplacement de base du badminton.",
+      "theme": "footwork",
+      "players": { "min": 1, "max": 4 },
+      "groupSetup": "À plusieurs : un joueur par moitié de terrain dans la longueur, ou on tourne à chaque série.",
+      "equipment": "Une raquette",
+      "diagram": {
+        "players": [
+          { "at": [3.9, 3.05] }
+        ],
+        "moves": [
+          { "from": [4.3, 2.7], "to": [5.9, 0.8], "label": "Vers un coin, puis retour au centre" },
+          { "from": [4.3, 3.4], "to": [5.9, 5.3], "label": "Vers un coin, puis retour au centre" },
+          { "from": [3.9, 2.6], "to": [3.9, 0.6], "label": "Vers un coin, puis retour au centre" },
+          { "from": [3.9, 3.5], "to": [3.9, 5.5], "label": "Vers un coin, puis retour au centre" },
+          { "from": [3.5, 2.7], "to": [1.0, 0.9], "label": "Vers un coin, puis retour au centre" },
+          { "from": [3.5, 3.4], "to": [1.0, 5.2], "label": "Vers un coin, puis retour au centre" }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 30, "rest": 30, "sets": 8 },
+          "steps": [
+            "Partir du centre de son demi-terrain, en position d’attente : pieds écartés, genoux fléchis, raquette devant.",
+            "Aller vers chaque coin dans l’ordre (filet, côtés, fond), mimer la frappe, puis revenir au centre.",
+            "Vitesse moyenne : la technique avant la vitesse."
+          ],
+          "keyPoints": "Petit saut d’élan avant chaque départ. Rester bas, dos droit, et revenir au centre à chaque fois."
+        },
+        "intermediate": {
+          "timer": { "effort": 40, "rest": 20, "sets": 12 },
+          "steps": [
+            "Partir du centre, en position d’attente, avec un petit saut d’élan (rebond sur place) avant chaque départ.",
+            "Coins dans un ordre au hasard, en mimant la bonne frappe : amorti au filet, défense sur les côtés, smash au fond.",
+            "40 s à vitesse de match, 20 s de récup."
+          ],
+          "keyPoints": "Au filet : grande fente, dernier pas sur la jambe côté raquette. Au fond : pas croisé puis ciseau pour revenir vers l’avant."
+        },
+        "advanced": {
+          "timer": { "effort": 20, "rest": 20, "sets": 12 },
+          "steps": [
+            "Partir du centre, en position d’attente, vers les coins au hasard, à vitesse maximale.",
+            "Ajouter un smash sauté au fond et une fente profonde au filet.",
+            "20 s à fond, 20 s de récup."
+          ],
+          "keyPoints": "Garder la même qualité d’appuis à la dernière série qu’à la première. Si la technique se dégrade, ralentir."
+        }
+      }
+    },
+    {
+      "id": "called-shadow",
+      "name": "Shadow à la demande",
+      "goal": "Shadow guidé : un partenaire montre le coin, le joueur s’y rend. Travaille la réaction au signal, comme en match.",
+      "theme": "footwork",
+      "players": { "min": 2, "max": 4 },
+      "groupSetup": "À 3 ou 4 : un meneur pour deux joueurs, un par moitié de terrain. Le meneur change à chaque série.",
+      "equipment": "Une raquette chacun",
+      "roles": [
+        { "id": "player", "name": "Joueur", "initial": "J" },
+        { "id": "caller", "name": "Meneur", "initial": "M" }
+      ],
+      "diagram": {
+        "players": [
+          { "role": "player", "at": [3.9, 3.05] },
+          { "role": "caller", "at": [8.5, 3.05] }
+        ],
+        "moves": [
+          { "role": "player", "from": [4.3, 2.7], "to": [5.9, 0.9], "label": "Vers le coin montré" },
+          { "role": "player", "from": [4.3, 3.4], "to": [5.9, 5.2], "label": "Vers le coin montré" },
+          { "role": "player", "from": [3.5, 2.7], "to": [1.1, 1.0], "label": "Vers le coin montré" },
+          { "role": "player", "from": [3.5, 3.4], "to": [1.1, 5.1], "label": "Vers le coin montré" }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 30, "rest": 30, "sets": 6 },
+          "steps": [
+            "Le joueur au centre de son demi-terrain ; le meneur de l’autre côté du filet, face à lui.",
+            "Le meneur montre un coin avec sa raquette ; le joueur s’y rend, mime la frappe et revient au centre.",
+            "Le meneur attend le retour au centre avant le coin suivant. On inverse les rôles à chaque série."
+          ],
+          "keyPoints": "Partir au signal, pas avant. Revenir au centre en restant face au filet."
+        },
+        "intermediate": {
+          "timer": { "effort": 30, "rest": 30, "sets": 8 },
+          "steps": [
+            "Joueur au centre, meneur en face, de l’autre côté du filet. Il montre le coin suivant dès que le joueur repasse au centre.",
+            "Le joueur part au signal, sans chercher à deviner.",
+            "Rythme soutenu. On inverse les rôles à chaque série."
+          ],
+          "keyPoints": "Petit saut d’élan au moment où le meneur montre le coin : c’est lui qui donne la vitesse de départ."
+        },
+        "advanced": {
+          "timer": { "effort": 30, "rest": 15, "sets": 10 },
+          "steps": [
+            "Joueur au centre, meneur en face. Le meneur feinte : il peut changer de coin au dernier moment.",
+            "Le joueur lit le changement et repart dans l’autre direction.",
+            "30 s à fond, 15 s de récup. On inverse les rôles à chaque série."
+          ],
+          "keyPoints": "Rester équilibré pour pouvoir changer de direction. Mieux vaut un départ juste qu’un départ trop tôt."
+        }
+      }
+    },
+    {
+      "id": "four-corner-multi-shuttle",
+      "name": "Multivolants 4 coins",
+      "goal": "Le relanceur envoie des volants aux 4 coins, l’un après l’autre ; le joueur court les frapper. Comme le shadow, mais avec de vrais volants.",
+      "theme": "footwork",
+      "players": { "min": 2, "max": 4 },
+      "groupSetup": "À 3 ou 4 : les autres ramassent et alimentent le relanceur. On tourne à chaque série.",
+      "equipment": "1 à 2 boîtes de volants",
+      "roles": [
+        { "id": "player", "name": "Joueur", "initial": "J" },
+        { "id": "feeder", "name": "Relanceur", "initial": "R" }
+      ],
+      "diagram": {
+        "players": [
+          { "role": "player", "at": [3.9, 3.05] },
+          { "role": "feeder", "at": [7.7, 3.05] }
+        ],
+        "rally": [
+          { "hitter": 1, "from": [7.7, 3.05], "to": [5.8, 0.9], "label": "Volant distribué" },
+          { "hitter": 1, "from": [7.7, 3.05], "to": [1.1, 5.1], "label": "Volant distribué" },
+          { "hitter": 1, "from": [7.7, 3.05], "to": [5.8, 5.2], "label": "Volant distribué" },
+          { "hitter": 1, "from": [7.7, 3.05], "to": [1.1, 0.9], "label": "Volant distribué" }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 30, "rest": 30, "sets": 6 },
+          "steps": [
+            "Le joueur au centre de son demi-terrain ; le relanceur en face, près du filet, avec la boîte de volants.",
+            "Le relanceur envoie un volant dans chaque coin, dans l’ordre ; le joueur le frappe (amorti au filet, dégagé au fond).",
+            "Le volant suivant part quand le joueur est revenu au centre. On inverse les rôles à chaque série."
+          ],
+          "keyPoints": "Revenir au centre à chaque fois. La qualité du déplacement passe avant la vitesse."
+        },
+        "intermediate": {
+          "timer": { "effort": 30, "rest": 30, "sets": 8 },
+          "steps": [
+            "Joueur au centre, relanceur en face, près du filet. Le relanceur envoie aux 4 coins, au hasard.",
+            "Le joueur frappe chaque volant vers une zone : amorti au filet, dégagé ou smash au fond.",
+            "Cadence de match : un volant toutes les 2 à 3 secondes. On inverse les rôles à chaque série."
+          ],
+          "keyPoints": "Relanceur : distribuer juste et au bon rythme, c’est lui qui fixe l’intensité. Joueur : petit saut d’élan au centre."
+        },
+        "advanced": {
+          "timer": { "effort": 20, "rest": 30, "sets": 12 },
+          "steps": [
+            "Joueur au centre, relanceur en face, près du filet. Cadence maximale : il envoie dès que le joueur repasse au centre.",
+            "Le joueur frappe chaque volant avec intention : rush au filet, amorti tranché ou smash sauté au fond.",
+            "20 s à fond, 30 s de récup. On inverse les rôles à chaque série."
+          ],
+          "keyPoints": "Petit saut d’élan à chaque distribution. Si la frappe devient approximative, le relanceur ralentit."
+        }
+      }
+    },
+    {
+      "id": "line-footwork",
+      "name": "Appuis rapides sur les lignes",
+      "goal": "Appuis rapides en prenant une ligne du terrain comme repère. Rend les pieds plus vifs, sans matériel.",
+      "theme": "footwork",
+      "players": { "min": 1, "max": 4 },
+      "groupSetup": "À plusieurs : chacun sa portion de ligne (service court, ligne centrale, couloirs), et tout le monde part au même signal.",
+      "equipment": "Rien : les lignes du terrain",
+      "diagram": {
+        "players": [
+          { "at": [4.72, 3.05] }
+        ],
+        "moves": [
+          { "from": [4.72, 2.6], "to": [4.72, 0.8], "label": "Pas chassés le long de la ligne" },
+          { "from": [4.9, 0.8], "to": [4.9, 5.3], "label": "Pas chassés le long de la ligne" },
+          { "from": [4.35, 5.3], "to": [5.1, 5.3], "label": "Pieds dedans-dehors" },
+          { "from": [5.1, 5.3], "to": [6.2, 4.6], "label": "Départ en fente vers le filet" }
+        ]
+      },
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 20, "rest": 20, "sets": 8 },
+          "steps": [
+            "Face à une ligne du terrain, poser vite pied droit puis pied gauche dessus, en alternance.",
+            "Puis à cheval sur la ligne : sauter pieds écartés, puis pieds joints, sans la toucher.",
+            "20 s rapides, 20 s de récup."
+          ],
+          "keyPoints": "Sur l’avant des pieds, genoux légèrement fléchis, buste droit. Des appuis courts et légers plutôt que des sauts hauts."
+        },
+        "intermediate": {
+          "timer": { "effort": 20, "rest": 20, "sets": 12 },
+          "steps": [
+            "Pas chassés le long de la ligne de service court, d’un côté du terrain à l’autre.",
+            "Puis dedans-dehors : deux pieds devant la ligne, deux pieds derrière, le plus vite possible.",
+            "Finir chaque série par un départ en fente vers le filet."
+          ],
+          "keyPoints": "Rester bas pendant toute la série. Les pieds restent près du sol, la raquette devant comme en jeu."
+        },
+        "advanced": {
+          "timer": { "effort": 15, "rest": 15, "sets": 16 },
+          "steps": [
+            "Enchaîner dedans-dehors, pas croisés et pas chassés le long de la ligne, sans pause.",
+            "Tous les 4 ou 5 appuis, un petit saut d’élan puis un départ explosif vers un coin du filet.",
+            "15 s à fond, 15 s de récup."
+          ],
+          "keyPoints": "La vitesse sans perdre l’équilibre : si les pieds s’emmêlent, ralentir. Le pas d’élan se fait sur l’avant des pieds, juste avant de partir."
+        }
+      }
+    },
+    {
+      "id": "explosive-jumps-and-starts",
+      "name": "Explosivité : sauts et départs",
+      "goal": "Des sauts et des départs très courts, à fond, avec une longue récupération. Rend les jambes plus explosives pour les départs en match.",
+      "theme": "fitness",
+      "fitnessKind": "explosive",
+      "players": { "min": 1, "max": 4 },
+      "equipment": "Aucun",
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 10, "rest": 50, "sets": 6 },
+          "steps": [
+            "Séries impaires (1re, 3e…) : 5 squats sautés (fléchir, sauter, se réceptionner en douceur).",
+            "Séries paires : départs en fente avant sur 2 pas, puis retour à reculons.",
+            "Effort court et explosif, puis récupération complète."
+          ],
+          "keyPoints": "Atterrir en douceur, genoux dans l’axe des pieds. On arrête la série si la réception se dégrade."
+        },
+        "intermediate": {
+          "timer": { "effort": 15, "rest": 45, "sets": 8 },
+          "steps": [
+            "Séries impaires : sauts de grenouille enchaînés (accroupi, sauter loin vers l’avant).",
+            "Séries paires : fentes sautées (en fente, sauter et changer de jambe en l’air).",
+            "15 s à vitesse maximale, 45 s de récup complète."
+          ],
+          "keyPoints": "Pousser fort, se réceptionner en silence. L’explosivité demande une récupération complète entre les séries."
+        },
+        "advanced": {
+          "timer": { "effort": 15, "rest": 45, "sets": 10 },
+          "steps": [
+            "Séries impaires : sauts groupés, genoux montés vers la poitrine.",
+            "Séries paires : fentes sautées, puis sprint sur 3 pas vers un coin du terrain.",
+            "15 s explosives, 45 s de récup : chaque saut doit rester maximal."
+          ],
+          "keyPoints": "Temps de contact au sol le plus court possible. Gainage actif pendant tous les sauts."
+        }
+      }
+    },
+    {
+      "id": "badminton-core",
+      "name": "Gainage spécial bad",
+      "goal": "Gainage du ventre et du dos. Un tronc solide stabilise les frappes et les changements de direction.",
+      "theme": "fitness",
+      "fitnessKind": "strength",
+      "players": { "min": 1, "max": 4 },
+      "equipment": "Un tapis (facultatif)",
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 30, "rest": 30, "sets": 6 },
+          "steps": [
+            "Séries impaires (1re, 3e…) : planche sur les avant-bras, corps aligné des épaules aux talons.",
+            "Séries paires : planche latérale (de côté, sur un avant-bras), en changeant de côté à chaque fois.",
+            "Tenir la position sans bouger jusqu’à la fin de l’effort."
+          ],
+          "keyPoints": "Respirer normalement, sans bloquer. Ventre serré, dos plat : si le bassin s’affaisse, on arrête."
+        },
+        "intermediate": {
+          "timer": { "effort": 40, "rest": 20, "sets": 8 },
+          "steps": [
+            "Séries impaires : planche sur les avant-bras, en levant une jambe tendue puis l’autre.",
+            "Séries paires : planche latérale, le bras du dessus passe sous le corps puis remonte vers le plafond.",
+            "Mouvements lents et contrôlés."
+          ],
+          "keyPoints": "Le bassin ne bouge pas quand la jambe se lève. Contrôler la descente autant que la montée."
+        },
+        "advanced": {
+          "timer": { "effort": 45, "rest": 15, "sets": 10 },
+          "steps": [
+            "Séries impaires : planche bras tendus, une main touche l’épaule opposée, en alternance, sans tourner le bassin.",
+            "Séries paires : planche latérale dynamique, la hanche descend vers le sol et remonte.",
+            "Rythme régulier jusqu’au bout de l’effort."
+          ],
+          "keyPoints": "Pieds écartés pour plus de stabilité, ou serrés pour plus de difficulté. Jamais de douleur au bas du dos."
+        }
+      }
+    },
+    {
+      "id": "shoulder-strengthening",
+      "name": "Épaules : renforcement à l’élastique",
+      "goal": "Renforcer les petits muscles de l’épaule qui freinent le bras après la frappe. Protège l’épaule des smashs à répétition.",
+      "theme": "fitness",
+      "fitnessKind": "strength",
+      "players": { "min": 1, "max": 4 },
+      "equipment": "Un élastique de renforcement",
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 30, "rest": 30, "sets": 6 },
+          "steps": [
+            "Accrocher l’élastique à hauteur de taille (poteau, grillage). Faire chaque mouvement des deux côtés.",
+            "Séries impaires : rotations externes. Coude collé au corps, plié à 90°, l’avant-bras s’écarte vers l’extérieur.",
+            "Séries paires : tirage. Élastique tendu devant soi, ramener les mains vers la poitrine en serrant les omoplates."
+          ],
+          "keyPoints": "Coude collé au corps sur les rotations. Charge légère : on doit pouvoir faire 15 répétitions propres."
+        },
+        "intermediate": {
+          "timer": { "effort": 40, "rest": 20, "sets": 8 },
+          "steps": [
+            "Séries impaires : rotations externes à 90°. Coude à hauteur d’épaule, l’avant-bras bascule de l’horizontale vers le haut.",
+            "Séries paires : écartés en Y puis en T. Élastique tendu devant soi, les bras s’ouvrent vers le haut puis sur les côtés.",
+            "Mouvements contrôlés : 2 secondes à l’aller, 2 au retour."
+          ],
+          "keyPoints": "Omoplates serrées et basses pendant tout le mouvement. Jamais de douleur pendant l’exercice."
+        },
+        "advanced": {
+          "timer": { "effort": 40, "rest": 20, "sets": 8 },
+          "steps": [
+            "Séries impaires : rotations externes à 90°, en tenant 2 s en fin de mouvement.",
+            "Séries paires : élastique accroché derrière soi, geste de smash au ralenti, puis freiner le retour du bras.",
+            "Surtout le bras de raquette, sans oublier l’autre."
+          ],
+          "keyPoints": "Le freinage protège l’épaule après chaque smash : c’est lui qu’on renforce. Jamais de douleur pendant l’exercice."
+        }
+      }
+    },
+    {
+      "id": "lateral-bounds",
+      "name": "Bonds latéraux et appuis",
+      "goal": "Bonds d’un pied sur l’autre, sur le côté. Travaille la poussée latérale et la stabilité du genou à la réception.",
+      "theme": "fitness",
+      "fitnessKind": "explosive",
+      "players": { "min": 1, "max": 4 },
+      "equipment": "Aucun",
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 10, "rest": 50, "sets": 6 },
+          "steps": [
+            "Sauter sur le côté d’un pied sur l’autre, à environ un mètre, en se réceptionnant sur un seul pied.",
+            "Tenir la réception 1 seconde, bien stable, avant le bond suivant.",
+            "10 s d’effort, récupération complète."
+          ],
+          "keyPoints": "Genou dans l’axe du pied à la réception, buste droit. La stabilité avant la distance."
+        },
+        "intermediate": {
+          "timer": { "effort": 15, "rest": 45, "sets": 8 },
+          "steps": [
+            "Bonds latéraux enchaînés, sans temps d’arrêt.",
+            "Toutes les 3 réceptions, départ en fente avant sur 2 pas, puis retour.",
+            "15 s à vitesse maximale, 45 s de récup."
+          ],
+          "keyPoints": "Pousser sur la jambe extérieure, se réceptionner sur l’avant du pied."
+        },
+        "advanced": {
+          "timer": { "effort": 15, "rest": 45, "sets": 10 },
+          "steps": [
+            "Bonds latéraux, avec changement de direction au signal (clap d’un partenaire) ou quand on le décide.",
+            "Puis enchaîner : bond latéral, fente avant, retour, saut groupé (genoux vers la poitrine).",
+            "15 s explosives, 45 s de récup : chaque appui doit rester maximal."
+          ],
+          "keyPoints": "Temps de contact au sol le plus court possible. Pousser sur la jambe extérieure pour changer de direction."
+        }
+      }
+    },
+    {
+      "id": "solo-warm-up",
+      "name": "Échauffement solo",
+      "goal": "Préparer le corps seul avant de jouer : faire monter le cœur, réveiller les articulations, puis se déplacer sur le terrain.",
+      "theme": "warm-up",
+      "players": { "min": 1, "max": 1 },
+      "equipment": "Une raquette, un élastique (facultatif)",
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 45, "rest": 15, "sets": 8 },
+          "steps": [
+            "Séries 1 à 3 : montée cardio. Pas chassés, montées de genoux, talons-fesses, en allers-retours sur le terrain.",
+            "Séries 4 à 6 : mobilité. Cercles de chevilles, de hanches, d’épaules et de poignets, puis squats et fentes lents.",
+            "Séries 7 et 8 : shadow léger (déplacements sans volant) sur le terrain, sans forcer."
+          ],
+          "keyPoints": "Monter en intensité petit à petit : on finit légèrement essoufflé, jamais à fond."
+        },
+        "intermediate": {
+          "timer": { "effort": 60, "rest": 15, "sets": 8 },
+          "steps": [
+            "Séries 1 et 2 : montée cardio. Pas chassés, montées de genoux, pas croisés, en allers-retours sur le terrain.",
+            "Séries 3 à 5 : activation. Squats, fentes, rotations d’épaules (avec élastique si possible), gestes de frappe à vide.",
+            "Séries 6 à 8 : shadow sur les 6 coins (filet, côtés, fond), de plus en plus vite."
+          ],
+          "keyPoints": "L’activation des épaules prépare au smash : ne pas la sauter. Les dernières séries ont le rythme de la séance."
+        },
+        "advanced": {
+          "timer": { "effort": 60, "rest": 10, "sets": 9 },
+          "steps": [
+            "Séries 1 et 2 : montée cardio, avec des changements de direction.",
+            "Séries 3 à 5 : activation. Rotations d’épaules à l’élastique, fentes avec rotation du buste, gestes de frappe à vide.",
+            "Séries 6 à 9 : shadow sur les 6 coins, avec 3 ou 4 accélérations courtes à vitesse de match."
+          ],
+          "keyPoints": "Finir par quelques départs explosifs : le corps doit être prêt pour le premier exercice."
+        }
+      }
+    },
+    {
+      "id": "partner-warm-up",
+      "name": "Échauffement à deux",
+      "goal": "S’échauffer ensemble : activer le corps, puis des échanges de plus en plus longs et rapides, du filet au fond du court.",
+      "theme": "warm-up",
+      "players": { "min": 2, "max": 4 },
+      "equipment": "Quelques volants, un élastique (facultatif)",
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 45, "rest": 15, "sets": 8 },
+          "steps": [
+            "Séries 1 à 3 : mobilité, chacun de son côté. Chevilles, hanches, épaules, poignets, puis squats et fentes lents.",
+            "Séries 4 à 6 : échanges tranquilles au filet, puis à mi-court, un joueur de chaque côté du filet.",
+            "Séries 7 et 8 : dégagés hauts, d’un fond de court à l’autre, sans forcer."
+          ],
+          "keyPoints": "On s’échauffe, on ne joue pas encore le point. Volants faciles pour le partenaire. Ne pas sauter l’activation des épaules."
+        },
+        "intermediate": {
+          "timer": { "effort": 60, "rest": 15, "sets": 8 },
+          "steps": [
+            "Séries 1 et 2 : activation des fessiers (squats, fentes) et des épaules (élastique si possible), puis pas chassés.",
+            "Séries 3 à 6 : échanges de plus en plus longs : au filet, puis drives à mi-court, puis dégagés.",
+            "Séries 7 et 8 : quelques smashs à mi-vitesse, chacun son tour, pendant que l’autre défend."
+          ],
+          "keyPoints": "Allonger les échanges et la distance petit à petit. Le smash vient en dernier, jamais au début. Ne pas sauter l’activation des épaules."
+        },
+        "advanced": {
+          "timer": { "effort": 60, "rest": 10, "sets": 9 },
+          "steps": [
+            "Séries 1 et 2 : activation des épaules à l’élastique, mobilité en mouvement et départs courts.",
+            "Séries 3 à 6 : échanges du filet au fond, en accélérant le rythme.",
+            "Séries 7 à 9 : enchaînements smash, défense, rush au filet, à vitesse de match."
+          ],
+          "keyPoints": "À la fin de l’échauffement, le rythme doit être celui du match. Ne pas sauter l’activation des épaules."
+        }
+      }
+    },
+    {
+      "id": "active-cool-down",
+      "name": "Retour au calme actif",
+      "goal": "Faire redescendre le cœur doucement après l’effort, en marchant et en respirant.",
+      "theme": "cool-down",
+      "players": { "min": 1, "max": 4 },
+      "equipment": "Aucun",
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 60, "rest": 0, "sets": 4 },
+          "steps": [
+            "Minutes 1 et 2 : marcher autour du terrain, à allure tranquille.",
+            "Minute 3 : continuer à marcher en respirant amplement : inspirer par le nez, souffler longuement par la bouche.",
+            "Minute 4 : s’asseoir ou s’allonger, et respirer calmement."
+          ],
+          "keyPoints": "Faire redescendre le cœur doucement : on doit pouvoir parler sans effort."
+        },
+        "intermediate": {
+          "timer": { "effort": 60, "rest": 0, "sets": 5 },
+          "steps": [
+            "Minutes 1 et 2 : footing très léger autour du terrain.",
+            "Minutes 3 et 4 : marcher en respirant amplement : inspirer par le nez, souffler longuement par la bouche.",
+            "Minute 5 : s’asseoir ou s’allonger, et respirer calmement."
+          ],
+          "keyPoints": "Faire redescendre le cœur doucement : on doit pouvoir parler sans effort."
+        },
+        "advanced": {
+          "timer": { "effort": 60, "rest": 0, "sets": 5 },
+          "steps": [
+            "Minutes 1 et 2 : footing léger autour du terrain, en ralentissant à chaque tour.",
+            "Minutes 3 et 4 : marcher en respirant amplement : inspirer par le nez, souffler longuement par la bouche.",
+            "Minute 5 : s’asseoir ou s’allonger, et respirer calmement."
+          ],
+          "keyPoints": "Plus la séance a été intense, plus le retour au calme compte. Boire un peu d’eau à la fin."
+        }
+      }
+    },
+    {
+      "id": "stretching",
+      "name": "Étirements",
+      "goal": "Étirer en douceur les muscles qui ont travaillé, une zone par série, pour finir la séance.",
+      "theme": "cool-down",
+      "players": { "min": 1, "max": 4 },
+      "equipment": "Un tapis (facultatif)",
+      "levels": {
+        "beginner": {
+          "timer": { "effort": 30, "rest": 10, "sets": 8 },
+          "steps": [
+            "Séries 1 à 4, bas du corps : mollets, avant des cuisses, arrière des cuisses, hanches.",
+            "Séries 5 à 8, haut du corps : épaules, bras, avant-bras, poignets.",
+            "Chaque étirement 30 s, sans à-coups, en respirant ; changer de côté à mi-temps."
+          ],
+          "keyPoints": "Étirer en douceur, sans douleur. On relâche si ça tire trop."
+        },
+        "intermediate": {
+          "timer": { "effort": 30, "rest": 10, "sets": 9 },
+          "steps": [
+            "Séries 1 à 5, bas du corps : mollets, avant des cuisses, arrière des cuisses, fessiers, hanches.",
+            "Séries 6 à 9, haut du corps : épaules, dos, avant-bras, poignets.",
+            "Chaque étirement 30 s, sans à-coups, en respirant ; changer de côté à mi-temps."
+          ],
+          "keyPoints": "Souffler pendant l’étirement pour relâcher le muscle. Les deux côtés, toujours."
+        },
+        "advanced": {
+          "timer": { "effort": 40, "rest": 10, "sets": 9 },
+          "steps": [
+            "Séries 1 à 5, bas du corps : mollets, arrière des cuisses, avant des cuisses, fessiers, intérieur des cuisses.",
+            "Séries 6 à 9, haut du corps : épaules, dos, avant-bras, poignets.",
+            "Chaque étirement 40 s, en relâchant un peu plus à chaque expiration ; changer de côté à mi-temps."
+          ],
+          "keyPoints": "Après une séance très explosive, préférer des étirements légers et garder les plus poussés pour un jour de repos."
+        }
+      }
+    }
+  ]
+}
