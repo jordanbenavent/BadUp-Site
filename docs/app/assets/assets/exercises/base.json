@@ -120,9 +120,9 @@
         "players": [
           { "at": [4.2, 3.05] }
         ],
-        "moves": [
-          { "from": [4.6, 2.7], "to": [6.0, 0.9], "label": "Fente vers le coin du filet, puis retour au centre" },
-          { "from": [4.6, 3.4], "to": [6.0, 5.2], "label": "Fente vers le coin du filet, puis retour au centre" }
+        "rally": [
+          { "hitter": 0, "move": true, "from": [4.2, 3.05], "to": [6.0, 0.9], "label": "Fente vers le coin du filet, puis retour au centre" },
+          { "hitter": 0, "move": true, "from": [4.2, 3.05], "to": [6.0, 5.2], "label": "Fente vers le coin du filet, puis retour au centre" }
         ]
       },
       "levels": {
@@ -167,9 +167,9 @@
         "players": [
           { "at": [5.6, 3.05] }
         ],
-        "shots": [
-          { "from": [6.3, 2.7], "via": [6.75, 2.55], "to": [7.2, 2.4], "label": "Contre-amorti au ras de la bande" },
-          { "from": [6.3, 3.5], "via": [9.6, 4.6], "to": [12.6, 4.8], "label": "Lift au fond si le volant est bas" }
+        "rally": [
+          { "hitter": 0, "from": [5.6, 3.05], "to": [7.2, 2.4], "type": "net", "label": "Contre-amorti au ras de la bande" },
+          { "hitter": 0, "from": [5.6, 3.05], "to": [12.6, 4.8], "type": "lift", "label": "Lift au fond si le volant est bas" }
         ]
       },
       "levels": {
@@ -375,9 +375,9 @@
         "players": [
           { "at": [4.2, 3.05] }
         ],
-        "moves": [
-          { "from": [3.8, 2.7], "to": [0.9, 0.9], "label": "Vers le coin du fond, puis retour au centre" },
-          { "from": [3.8, 3.4], "to": [0.9, 5.2], "label": "Vers le coin du fond, puis retour au centre" }
+        "rally": [
+          { "hitter": 0, "move": true, "from": [4.2, 3.05], "to": [0.9, 0.9], "label": "Vers le coin du fond, puis retour au centre" },
+          { "hitter": 0, "move": true, "from": [4.2, 3.05], "to": [0.9, 5.2], "label": "Vers le coin du fond, puis retour au centre" }
         ]
       },
       "levels": {
@@ -422,13 +422,9 @@
         "players": [
           { "at": [2.2, 3.05] }
         ],
-        "shots": [
-          { "from": [2.4, 2.8], "via": [6.7, 2.4], "to": [10.0, 2.0], "label": "Smash" },
-          { "from": [2.4, 3.4], "via": [6.7, 3.9], "to": [7.6, 4.3], "label": "Amorti" }
-        ],
-        "targets": [
-          { "x": 9.6, "y": 1.6, "width": 0.8, "height": 0.8 },
-          { "x": 7.2, "y": 3.9, "width": 0.8, "height": 0.8 }
+        "rally": [
+          { "hitter": 0, "from": [2.2, 3.05], "to": [10.0, 2.0], "type": "smash", "target": true, "targetSize": [0.8, 0.8] },
+          { "hitter": 0, "from": [2.2, 3.05], "to": [7.6, 4.3], "type": "drop", "target": true, "targetSize": [0.8, 0.8] }
         ]
       },
       "levels": {
@@ -577,10 +573,10 @@
         "players": [
           { "at": [4.4, 3.05] }
         ],
-        "moves": [
-          { "from": [4.4, 2.6], "to": [4.4, 1.0], "label": "Pas de côté pour défendre, puis retour" },
-          { "from": [4.4, 3.5], "to": [4.4, 5.1], "label": "Pas de côté pour défendre, puis retour" },
-          { "from": [4.9, 3.05], "to": [5.9, 3.05], "label": "Pas en avant pour bloquer, puis retour" }
+        "rally": [
+          { "hitter": 0, "move": true, "from": [4.4, 3.05], "to": [4.4, 1.0], "label": "Pas de côté pour défendre, puis retour" },
+          { "hitter": 0, "move": true, "from": [4.4, 3.05], "to": [4.4, 5.1], "label": "Pas de côté pour défendre, puis retour" },
+          { "hitter": 0, "move": true, "from": [4.4, 3.05], "to": [5.9, 3.05], "label": "Pas en avant pour bloquer, puis retour" }
         ]
       },
       "levels": {
@@ -625,11 +621,8 @@
         "players": [
           { "at": [4.3, 3.7] }
         ],
-        "shots": [
-          { "from": [4.5, 3.6], "via": [6.7, 2.9], "to": [8.95, 2.75], "label": "Service court" }
-        ],
-        "targets": [
-          { "x": 8.68, "y": 2.45, "width": 0.5, "height": 0.6 }
+        "rally": [
+          { "hitter": 0, "from": [4.3, 3.7], "to": [8.93, 2.75], "type": "serve", "label": "Service court", "target": true, "targetSize": [0.5, 0.6] }
         ]
       },
       "levels": {
@@ -727,11 +720,8 @@
         "players": [
           { "at": [4.0, 2.3] }
         ],
-        "shots": [
-          { "from": [4.2, 2.4], "via": [8.5, 3.5], "to": [12.9, 4.1], "label": "Service long, qui retombe à la verticale" }
-        ],
-        "targets": [
-          { "x": 12.4, "y": 3.4, "width": 0.9, "height": 1.2 }
+        "rally": [
+          { "hitter": 0, "from": [4.0, 2.3], "to": [12.85, 4.0], "type": "serve", "label": "Service long, qui retombe à la verticale", "target": true, "targetSize": [0.9, 1.2] }
         ]
       },
       "levels": {
@@ -1107,13 +1097,13 @@
         "players": [
           { "at": [3.9, 3.05] }
         ],
-        "moves": [
-          { "from": [4.3, 2.7], "to": [5.9, 0.8], "label": "Vers un coin, puis retour au centre" },
-          { "from": [4.3, 3.4], "to": [5.9, 5.3], "label": "Vers un coin, puis retour au centre" },
-          { "from": [3.9, 2.6], "to": [3.9, 0.6], "label": "Vers un coin, puis retour au centre" },
-          { "from": [3.9, 3.5], "to": [3.9, 5.5], "label": "Vers un coin, puis retour au centre" },
-          { "from": [3.5, 2.7], "to": [1.0, 0.9], "label": "Vers un coin, puis retour au centre" },
-          { "from": [3.5, 3.4], "to": [1.0, 5.2], "label": "Vers un coin, puis retour au centre" }
+        "rally": [
+          { "hitter": 0, "move": true, "from": [3.9, 3.05], "to": [5.9, 0.8], "label": "Vers un coin, puis retour au centre" },
+          { "hitter": 0, "move": true, "from": [3.9, 3.05], "to": [5.9, 5.3], "label": "Vers un coin, puis retour au centre" },
+          { "hitter": 0, "move": true, "from": [3.9, 3.05], "to": [3.9, 0.6], "label": "Vers un coin, puis retour au centre" },
+          { "hitter": 0, "move": true, "from": [3.9, 3.05], "to": [3.9, 5.5], "label": "Vers un coin, puis retour au centre" },
+          { "hitter": 0, "move": true, "from": [3.9, 3.05], "to": [1.0, 0.9], "label": "Vers un coin, puis retour au centre" },
+          { "hitter": 0, "move": true, "from": [3.9, 3.05], "to": [1.0, 5.2], "label": "Vers un coin, puis retour au centre" }
         ]
       },
       "levels": {
@@ -1163,11 +1153,11 @@
           { "role": "player", "at": [3.9, 3.05] },
           { "role": "caller", "at": [8.5, 3.05] }
         ],
-        "moves": [
-          { "role": "player", "from": [4.3, 2.7], "to": [5.9, 0.9], "label": "Vers le coin montré" },
-          { "role": "player", "from": [4.3, 3.4], "to": [5.9, 5.2], "label": "Vers le coin montré" },
-          { "role": "player", "from": [3.5, 2.7], "to": [1.1, 1.0], "label": "Vers le coin montré" },
-          { "role": "player", "from": [3.5, 3.4], "to": [1.1, 5.1], "label": "Vers le coin montré" }
+        "rally": [
+          { "hitter": 0, "move": true, "from": [3.9, 3.05], "to": [5.9, 0.9], "label": "Vers le coin montré" },
+          { "hitter": 0, "move": true, "from": [3.9, 3.05], "to": [5.9, 5.2], "label": "Vers le coin montré" },
+          { "hitter": 0, "move": true, "from": [3.9, 3.05], "to": [1.1, 1.0], "label": "Vers le coin montré" },
+          { "hitter": 0, "move": true, "from": [3.9, 3.05], "to": [1.1, 5.1], "label": "Vers le coin montré" }
         ]
       },
       "levels": {
@@ -1264,13 +1254,12 @@
       "equipment": "Rien : les lignes du terrain",
       "diagram": {
         "players": [
-          { "at": [4.72, 3.05] }
+          { "at": [4.72, 0.8] }
         ],
-        "moves": [
-          { "from": [4.72, 2.6], "to": [4.72, 0.8], "label": "Pas chassés le long de la ligne" },
-          { "from": [4.9, 0.8], "to": [4.9, 5.3], "label": "Pas chassés le long de la ligne" },
-          { "from": [4.35, 5.3], "to": [5.1, 5.3], "label": "Pieds dedans-dehors" },
-          { "from": [5.1, 5.3], "to": [6.2, 4.6], "label": "Départ en fente vers le filet" }
+        "rally": [
+          { "hitter": 0, "move": true, "from": [4.72, 0.8], "to": [4.72, 5.3], "label": "Pas chassés le long de la ligne", "replace": false },
+          { "hitter": 0, "move": true, "from": [4.72, 5.3], "to": [5.1, 5.3], "label": "Pieds dedans-dehors", "replace": false },
+          { "hitter": 0, "move": true, "from": [5.1, 5.3], "to": [6.2, 4.6], "label": "Départ en fente vers le filet" }
         ]
       },
       "levels": {
